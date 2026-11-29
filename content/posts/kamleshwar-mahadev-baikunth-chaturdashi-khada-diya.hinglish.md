@@ -1,9 +1,11 @@
 ---
 title: "Kamleshwar Mahadev, Srinagar Garhwal: Baikunth Chaturdashi 2026 par Khada Diya — date, katha aur manyata"
-excerpt: "23 November 2026 ko Baikunth Chaturdashi ki raat Srinagar ke Kamleshwar Mahadev mandir me santan ki kaamna wale dampati poori raat haath me diya lekar khade rahenge. Jaaniye Khada Diya, sahasra kamal ki katha aur 10 din ke mele ki poori jaankari."
+excerpt: "Har saal Baikunth Chaturdashi ki raat Srinagar ke Kamleshwar Mahadev mandir me santan ki kaamna wale dampati poori raat haath me diya lekar khade rehte hain. 2026 me ye anushthan 23 November ko hua aur mela 2 December tak hai. Jaaniye Khada Diya aur sahasra kamal ki katha."
 ---
 
 Alaknanda kinare base **Srinagar (Pauri Garhwal)** me ek raat aisi aati hai jab poora shehar jaagta hai. Mandir ke aangan me saikdon diye timtimate hain aur kai dampati poori raat **haath me jalta diya lekar khade** rehte hain. Ye raat hai **Baikunth Chaturdashi** ki, aur jagah hai Garhwal ka prachin **Kamleshwar Mahadev mandir**.
+
+> **Update (29 November 2026):** Is saal Baikunth Chaturdashi aur Khada Diya anushthan 23 November 2026 ko hua. Srinagar ka Baikunth Chaturdashi mela 2 December tak chal raha hai.
 
 ## Baikunth Chaturdashi 2026 kab hai?
 
