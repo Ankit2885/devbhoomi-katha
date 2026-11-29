@@ -361,3 +361,4 @@ body > .skiptranslate { display: none !important; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+.art-meta .alt-lang { color: var(--geru); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
