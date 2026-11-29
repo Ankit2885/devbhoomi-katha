@@ -1,18 +1,11 @@
-// हिंदी और Hinglish दोनों रूप एक साथ रखता है; जो भाषा चुनी है वही दिखती है
-export default function T({ hi, hg, as: Tag = "span", className = "", html = false }) {
-  const alt = hg || hi;
-  if (html) {
-    return (
-      <>
-        <Tag className={`l-hi ${className}`} dangerouslySetInnerHTML={{ __html: hi }} />
-        <Tag className={`l-hg ${className}`} dangerouslySetInnerHTML={{ __html: alt }} />
-      </>
-    );
-  }
-  return (
-    <>
-      <Tag className={`l-hi ${className}`}>{hi}</Tag>
-      <Tag className={`l-hg ${className}`}>{alt}</Tag>
-    </>
-  );
+"use client";
+import { useEffectiveLang } from "@/lib/lang";
+
+// हिंदी/Hinglish में से सिर्फ़ चुनी हुई भाषा रेंडर करता है।
+// सर्वर HTML में केवल हिंदी जाती है — छिपा हुआ दोहरा टेक्स्ट नहीं (SEO के लिए ज़रूरी)।
+export default function T({ hi, hg, as: Tag = "span", className, html = false }) {
+  const lang = useEffectiveLang();
+  const text = lang === "hinglish" && hg ? hg : hi;
+  if (html) return <Tag className={className} dangerouslySetInnerHTML={{ __html: text }} />;
+  return className ? <Tag className={className}>{text}</Tag> : <>{text}</>;
 }

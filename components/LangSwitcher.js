@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { autoLanguages } from "@/lib/site";
+import { useLang, setSiteLang } from "@/lib/lang";
 
 // Google Translate अपनी cookie मुख्य डोमेन (.creatorkitly.com) पर भी लिख देता है,
 // इसलिए host और उसके हर parent domain से cookie हटानी पड़ती है — वरना भाषा वापस नहीं बदलती
@@ -29,16 +30,15 @@ function currentAuto() {
 }
 
 export default function LangSwitcher() {
-  const [lang, setLang] = useState("hi");
+  const siteLang = useLang();
+  const [auto, setAuto] = useState(null);
   const [open, setOpen] = useState(false);
   const ref = useRef(null);
+  const lang = auto || siteLang;
 
   useEffect(() => {
-    const auto = currentAuto();
-    if (auto && auto !== "hi") return setLang(auto);
-    try {
-      setLang(localStorage.getItem("dk-lang") === "hinglish" ? "hinglish" : "hi");
-    } catch {}
+    const a = currentAuto();
+    if (a && a !== "hi") setAuto(a);
   }, []);
 
   useEffect(() => {
@@ -51,15 +51,14 @@ export default function LangSwitcher() {
     setOpen(false);
     const hadAuto = currentAuto();
     if (code === "hi" || code === "hinglish") {
-      try { localStorage.setItem("dk-lang", code); } catch {}
       if (hadAuto) {
+        try { localStorage.setItem("dk-lang", code); } catch {}
         // अनुवाद चालू था: cookie हटाकर साफ़ पेज दोबारा लोड करो (React को छुए बिना)
         clearGoogTrans();
         location.reload();
         return;
       }
-      document.documentElement.setAttribute("data-lang", code);
-      setLang(code);
+      setSiteLang(code);
       return;
     }
     if (hadAuto === code) return;
