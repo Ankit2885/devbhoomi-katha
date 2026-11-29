@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#6e1b17"/>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="1.6" fill="#fffaf2" opacity=".09"/></pattern>
+  <rect width="1200" height="630" fill="url(#dots)"/>
+  <rect x="22" y="22" width="1156" height="586" rx="18" fill="none" stroke="#fffaf2" stroke-width="3"/>
+  <rect x="36" y="36" width="1128" height="558" rx="12" fill="none" stroke="#fffaf2" stroke-width="3" stroke-dasharray="2 10" stroke-linecap="round"/>
+  <g transform="translate(60 60)" fill="none" stroke="#fffaf2" stroke-width="2.5"><circle r="14"/><circle r="5" fill="#fffaf2"/></g><g transform="translate(1140 60)" fill="none" stroke="#fffaf2" stroke-width="2.5"><circle r="14"/><circle r="5" fill="#fffaf2"/></g><g transform="translate(60 570)" fill="none" stroke="#fffaf2" stroke-width="2.5"><circle r="14"/><circle r="5" fill="#fffaf2"/></g><g transform="translate(1140 570)" fill="none" stroke="#fffaf2" stroke-width="2.5"><circle r="14"/><circle r="5" fill="#fffaf2"/></g>
+
+    <g transform="translate(600 300)" fill="none" stroke="#e3b04b" stroke-width="3">
+  <rect x="-170" y="-170" width="340" height="340"/><circle r="144.5"/><circle r="118.99999999999999"/>
+  <path d="M0 -102 L91.8 56.1 L-91.8 56.1Z"/><path d="M0 102 L91.8 -56.1 L-91.8 -56.1Z"/><path d="M0 -81.6 L73.44 44.88 L-73.44 44.88Z"/><path d="M0 81.6 L73.44 -44.88 L-73.44 -44.88Z"/><path d="M0 -61.199999999999996 L55.08 33.660000000000004 L-55.08 33.660000000000004Z"/><path d="M0 61.199999999999996 L55.08 -33.660000000000004 L-55.08 -33.660000000000004Z"/><path d="M0 -40.8 L36.72 22.44 L-36.72 22.44Z"/><path d="M0 40.8 L36.72 -22.44 L-36.72 -22.44Z"/>
+  <circle r="5" fill="#e3b04b"/></g>
+    <g transform="translate(200 480) scale(1.2)"><path d="M0 -40 C8 -26 12 -16 0 -4 C-12 -16 -8 -26 0 -40Z" fill="#e3b04b"/><path d="M0 -28 C3 -22 4 -16 0 -10 C-4 -16 -3 -22 0 -28Z" fill="#fffaf2"/><path d="M-36 0 Q0 -4 36 0 Q30 24 0 24 Q-30 24 -36 0Z" fill="#8a241f" stroke="#fffaf2" stroke-width="2.5"/></g><g transform="translate(1000 480) scale(1.2)"><path d="M0 -40 C8 -26 12 -16 0 -4 C-12 -16 -8 -26 0 -40Z" fill="#e3b04b"/><path d="M0 -28 C3 -22 4 -16 0 -10 C-4 -16 -3 -22 0 -28Z" fill="#fffaf2"/><path d="M-36 0 Q0 -4 36 0 Q30 24 0 24 Q-30 24 -36 0Z" fill="#8a241f" stroke="#fffaf2" stroke-width="2.5"/></g>
+  </svg>
