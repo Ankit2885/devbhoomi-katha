@@ -2,6 +2,13 @@
 
 Newest first. Add an entry for every significant change (see `CLAUDE.md`).
 
+## 2026-11-29 — Indexing fix: one language per page + 5 trending posts
+- **Found (Search Console):** every katha page was "Crawled – currently not indexed" (fetch OK, indexing allowed, canonical OK, sitemap read 27 Nov with 31 URLs). Cause we could fix: each page's HTML carried the full Hindi **and** full Hinglish text, with one half hidden by CSS (`l-hi`/`l-hg`) — the `<h1>` was literally both titles glued together. Google treats large hidden duplicate blocks as low quality.
+- **Changed:** `T` is now a client component that renders only one language (server HTML = Hindi); new `lib/lang.js` (`useLang`, `setSiteLang`, `LangScope`); post page split into `components/PostView.js` + new route `/katha/[slug]/hinglish` (own title/description/canonical, `inLanguage: hi-Latn`, Hinglish FAQ schema); `PostLangSync` + `AltLangLink` switch between the two URLs; `LangSwitcher` uses the shared state; sitemap now 58 URLs incl. Hinglish pages; Article JSON-LD gets publisher logo + sameAs, `dateModified` from new `updated:` frontmatter; परिचय page rewritten (how we write, fact-checking, contributor) with its own description.
+- **Trends (Google Trends, last 30 days, rising):** Uttarakhand — daat kali mandir (breakout), omkareshwar mandir (breakout), Kalimath +3,900%, Ukhimath +300%, kamleshwar mandir (breakout), surkanda mata mandir (breakout); Himachal — jatoli mandir solan (breakout), Sarahan (breakout).
+- **New posts:** शीतकालीन चारधाम यात्रा (Panchjanya/Amar Ujala/ETV), डाट काली मंदिर देहरादून (AajTak/Jagran/ABP), कालीमठ (Wikipedia), जटोली शिव मंदिर सोलन, भीमाकाली मंदिर सराहन (Wikipedia). Kamleshwar post marked updated after 23 Nov.
+- **Next:** watch Search Console "Pages" over 1–3 weeks; get a few real links (creatorkitly.com footer, YouTube descriptions, Facebook posts) — new subdomains with zero links are often left unindexed even when the HTML is clean.
+
 ## 2026-11-20 — Trending posts from Google Trends + keyword/FAQ SEO
 - **Trends checked (Google Trends, Uttarakhand + Himachal, "mandir", past 3 months, rising):** neem karoli baba mandir dehradun (breakout), vindhyavasini mandir haridwar +3,400%, gauri kedareshwar +2,700%, kamleshwar mahadev mandir +800%, mandir aipan design +350–450%, naina devi mandir himachal +300%, nagarkot mata mandir (breakout, Himachal); Baikunth Chaturdashi searches peak every November.
 - **New posts:** कमलेश्वर महादेव / बैकुंठ चतुर्दशी 2026 खड़ा दीया (Garhwal, festival 23 Nov 2026; sources Amar Ujala, Regional Reporter), नैना देवी मंदिर बिलासपुर, बज्रेश्वरी देवी / नगरकोट धाम कांगड़ा (Himachal; facts from Wikipedia). Each with cover + inline graphic, Hinglish version, FAQ section, internal links.
