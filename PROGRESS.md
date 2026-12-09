@@ -2,6 +2,11 @@
 
 Newest first. Add an entry for every significant change (see `CLAUDE.md`).
 
+## 2026-12-09 — Still not indexed by Google → IndexNow for Bing/DuckDuckGo
+- **Found:** Google re-crawled the fixed pages on 29 Nov but kept them "Crawled – currently not indexed"; the validation started 29 Nov **failed on 1 Dec** (75 URLs across creatorkitly.com + katha). Sitemap, canonical, robots and rendering are all fine, so this is Google's quality/trust call on a new subdomain with no outside links (URL Inspection: "Referring page: none detected").
+- **Changed:** IndexNow — key file `public/2cf13ce068863fc69ff65893769acfe6.txt`, `lib/indexnow.js`, route `/api/indexnow?k=<key>` that posts all sitemap URLs to api.indexnow.org (Bing, DuckDuckGo, Yahoo, Yandex, Seznam, Naver).
+- **Needs owner:** links from creatorkitly.com and YouTube/Facebook; Bing Webmaster Tools import from Search Console (Microsoft sign-in).
+
 ## 2026-11-29 — Indexing fix: one language per page + 5 trending posts
 - **Found (Search Console):** every katha page was "Crawled – currently not indexed" (fetch OK, indexing allowed, canonical OK, sitemap read 27 Nov with 31 URLs). Cause we could fix: each page's HTML carried the full Hindi **and** full Hinglish text, with one half hidden by CSS (`l-hi`/`l-hg`) — the `<h1>` was literally both titles glued together. Google treats large hidden duplicate blocks as low quality.
 - **Changed:** `T` is now a client component that renders only one language (server HTML = Hindi); new `lib/lang.js` (`useLang`, `setSiteLang`, `LangScope`); post page split into `components/PostView.js` + new route `/katha/[slug]/hinglish` (own title/description/canonical, `inLanguage: hi-Latn`, Hinglish FAQ schema); `PostLangSync` + `AltLangLink` switch between the two URLs; `LangSwitcher` uses the shared state; sitemap now 58 URLs incl. Hinglish pages; Article JSON-LD gets publisher logo + sameAs, `dateModified` from new `updated:` frontmatter; परिचय page rewritten (how we write, fact-checking, contributor) with its own description.
