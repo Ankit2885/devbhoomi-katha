@@ -12,6 +12,9 @@ keywords: ["धारी देवी मंदिर", "dhari devi temple", "�
 
 श्रीनगर (गढ़वाल) से कुछ किलोमीटर आगे, **अलकनंदा नदी** के बीच एक चट्टान पर विराजमान हैं **माँ धारी देवी**। गढ़वाल के लोग उन्हें **चारधाम की रक्षक** मानते हैं। 2013 के बाद यह मंदिर पूरे देश में चर्चा का विषय बन गया। क्यों? आइए समझते हैं।
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Dhari_Devi_Temple_Scenic_View.jpg/1280px-Dhari_Devi_Temple_Scenic_View.jpg" alt="अलकनंदा के बीच धारी देवी मंदिर" width="1280" height="720" referrerpolicy="no-referrer"><figcaption>अलकनंदा के बीच धारी देवी मंदिर <span class="credit">· फ़ोटो: <a href="https://commons.wikimedia.org/wiki/File:Dhari_Devi_Temple_Scenic_View.jpg" target="_blank" rel="noopener nofollow">Wiki maddymadhavan</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a>, विकिमीडिया कॉमन्स</span></figcaption></figure>
+
 ## मान्यता क्या है?
 
 लोक मान्यता के अनुसार धारी देवी की मूर्ति का **ऊपरी भाग** यहाँ पूजा जाता है, जबकि **निचला भाग** कालीमठ में माना जाता है। कहा जाता है कि देवी दिन में तीन रूप बदलती हैं — सुबह कन्या, दोपहर युवती और शाम को वृद्धा।

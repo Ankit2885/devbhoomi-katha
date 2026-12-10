@@ -17,6 +17,9 @@ sources:
 
 हिमाचल के **कांगड़ा शहर** में दूर से ही एक मंदिर का **सुनहरा कलश** चमकता दिखता है। पहाड़ के लोग इसे प्यार से **"नगरकोट वाली माता"** या **"कांगड़ा देवी"** कहते हैं। यह है **माँ बज्रेश्वरी (वज्रेश्वरी) देवी** का धाम — जिसे **नगरकोट धाम** भी कहा जाता है।
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/0051223_Vajreshwari_Devi_Mandir%2C_Kangra_Himachal_Pradesh_011.jpg/960px-0051223_Vajreshwari_Devi_Mandir%2C_Kangra_Himachal_Pradesh_011.jpg" alt="बज्रेश्वरी देवी मंदिर, कांगड़ा" width="960" height="1280" referrerpolicy="no-referrer"><figcaption>बज्रेश्वरी देवी मंदिर, कांगड़ा <span class="credit">· फ़ोटो: <a href="https://commons.wikimedia.org/wiki/File:0051223_Vajreshwari_Devi_Mandir%2C_Kangra_Himachal_Pradesh_011.jpg" target="_blank" rel="noopener nofollow">Ms Sarah Welch</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener nofollow">CC0</a>, विकिमीडिया कॉमन्स</span></figcaption></figure>
+
 ## कहाँ है बज्रेश्वरी देवी मंदिर?
 
 - **स्थान:** कांगड़ा शहर, ज़िला कांगड़ा, हिमाचल प्रदेश

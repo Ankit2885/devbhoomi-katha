@@ -15,6 +15,9 @@ sources:
 
 **चमोली, गढ़वाल।** भगवान **बद्री विशाल** के धाम **बद्रीनाथ** के कपाट **सोमवार, 16 नवंबर 2026** की रात **9 बजकर 37 मिनट** पर वैदिक मंत्रोच्चार के साथ **शीतकाल के लिए बंद** कर दिए गए। इसके साथ ही इस साल की **चारधाम यात्रा** पूरी हो गई।
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Badrinath_Temple%2C_Uttarakhand_%28Photo-_Vishwanath_Negi%29.jpg/1280px-Badrinath_Temple%2C_Uttarakhand_%28Photo-_Vishwanath_Negi%29.jpg" alt="बद्रीनाथ मंदिर, चमोली" width="1280" height="763" referrerpolicy="no-referrer"><figcaption>बद्रीनाथ मंदिर, चमोली <span class="credit">· फ़ोटो: <a href="https://commons.wikimedia.org/wiki/File:Badrinath_Temple%2C_Uttarakhand_%28Photo-_Vishwanath_Negi%29.jpg" target="_blank" rel="noopener nofollow">Vishwanath Negi</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener nofollow">CC BY 4.0</a>, विकिमीडिया कॉमन्स</span></figcaption></figure>
+
 ## इस साल रिकॉर्ड श्रद्धालु
 
 मीडिया रिपोर्टों के अनुसार इस यात्रा सीज़न में करीब **23 लाख** श्रद्धालुओं ने बद्रीनाथ धाम के दर्शन किए। कपाट इस बार लगभग **207 दिन** खुले रहे।

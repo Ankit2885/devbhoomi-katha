@@ -5,6 +5,9 @@ excerpt: "Tehri Garhwal mein Dhanaulti ke paas, kareeb 2,756 metre ki oonchai pa
 
 Mussoorie se Dhanaulti ki or badhte hue, pahad ki ek oonchi choti par laal dhwaj lehrata dikhta hai. Yeh hai **Maa Surkanda Devi** ka mandir — **Tehri Garhwal** ka prasiddh **siddhpeeth**.
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Surkanda_devi_temple%2CDhanaulti%2CIndia.JPG/1280px-Surkanda_devi_temple%2CDhanaulti%2CIndia.JPG" alt="Surkanda Devi Mandir, Dhanaulti" width="1280" height="960" referrerpolicy="no-referrer"><figcaption>Surkanda Devi Mandir, Dhanaulti <span class="credit">· Photo: <a href="https://commons.wikimedia.org/wiki/File:Surkanda_devi_temple%2CDhanaulti%2CIndia.JPG" target="_blank" rel="noopener nofollow">Lucky Shalini</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener nofollow">CC BY-SA 3.0</a>, Wikimedia Commons</span></figcaption></figure>
+
 ## Kahan hai mandir?
 
 Surkanda Devi mandir **Tehri Garhwal zile** mein **Dhanaulti** ke paas, lagbhag **2,756 metre** ki oonchai par hai. Saaf mausam mein yahan se Himalaya ki barfeeli chotiyon ki lambi kataar dikhai deti hai.

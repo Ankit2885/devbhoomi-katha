@@ -5,6 +5,9 @@ excerpt: "Chamoli ki oonchi pahadiyon mein ek chhoti jheel, jiske kinare saikdon
 
 Himalaya mein **Trishul** aur **Nanda Ghunti** chotiyon ke beech, bahut oonchai par ek chhoti-si jheel hai — **Roopkund**. Saal ke zyadatar mahine yeh barf se jami rehti hai. Lekin jab garmiyon mein barf pighalti hai, to paani ke kinare aur tal par **insaani kankal** dikhai dene lagte hain. Isiliye ise **"Kankal Jheel"** ya **"Rahasya Jheel"** bhi kaha jaata hai.
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Roopkund_-_The_Mystery_Lake.jpg/1280px-Roopkund_-_The_Mystery_Lake.jpg" alt="Roopkund jheel" width="1280" height="851" referrerpolicy="no-referrer"><figcaption>Roopkund jheel <span class="credit">· Photo: <a href="https://commons.wikimedia.org/wiki/File:Roopkund_-_The_Mystery_Lake.jpg" target="_blank" rel="noopener nofollow">Shubhamrathod15</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a>, Wikimedia Commons</span></figcaption></figure>
+
 ## Kankal kab mile?
 
 1942 mein Nanda Devi kshetra ke ek van ranger **Hari Kishan Madhwal** ne yahan kankal dekhe. Us samay doosra vishwa yuddh chal raha tha, isliye Angrez afsaron ko pehle darr hua ki ye kahin chhipkar aaye Japani sainik to nahi. Lekin jaanch mein pata chala ki kankal usse kahin zyada purane hain.

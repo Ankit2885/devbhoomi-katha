@@ -5,6 +5,9 @@ excerpt: "Almora se kareeb 36 kilometre door, Jataganga ghati mein devdar ke jun
 
 Oonche-oonche **devdar** ke ped, unke beech behti chhoti-si **Jataganga** nadi, aur patthar ke bane darjanon chhote-bade shikhar. Almora zile ka **Jageshwar Dham** pehli nazar mein hi kisi aur yug mein le jaata hai.
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Jageshwar_temples..JPG/1280px-Jageshwar_temples..JPG" alt="Jageshwar Mandir Samooh, Almora" width="1280" height="853" referrerpolicy="no-referrer"><figcaption>Jageshwar Mandir Samooh, Almora <span class="credit">· Photo: <a href="https://commons.wikimedia.org/wiki/File:Jageshwar_temples..JPG" target="_blank" rel="noopener nofollow">RFIndia</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener nofollow">CC BY-SA 3.0</a>, Wikimedia Commons</span></figcaption></figure>
+
 ## Kahan hai Jageshwar?
 
 Jageshwar, **Almora se lagbhag 36 kilometre uttar-poorv** mein Kumaon kshetra mein hai. Mandir samooh kareeb **1,870 metre** ki oonchai par, devdar ke jungle se ghiri **Jataganga ghati** mein basa hai. Almora–Pithoragarh marg par **Artola** gaon se ek sadak alag hokar yahan pahunchti hai.

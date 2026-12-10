@@ -5,6 +5,9 @@ excerpt: "Chitai mandir mein bandhi hazaron ghantiyan aur arziyan batati hain ki
 
 Almora se lagbhag 8 kilometre door, cheed ke pedon ke beech ek mandir hai jahan pahunchte hi ghantiyon ki awaaz aapka swagat karti hai. Chhoti, badi, peetal ki, taambe ki — hazaron ghantiyan. Aur unke beech bandhe hain kaagaz ke tukde, jin par logon ne apni pareshani likhi hai. Yeh hai **Chitai Golu Devta Mandir**.
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Entrance_of_Chitai_Golu_Devta_Temple.jpg/960px-Entrance_of_Chitai_Golu_Devta_Temple.jpg" alt="Chitai Golu Devta Mandir ka pravesh dwaar, ghantiyon se bhara" width="960" height="1440" referrerpolicy="no-referrer"><figcaption>Chitai Golu Devta Mandir ka pravesh dwaar, ghantiyon se bhara <span class="credit">· Photo: <a href="https://commons.wikimedia.org/wiki/File:Entrance_of_Chitai_Golu_Devta_Temple.jpg" target="_blank" rel="noopener nofollow">Kanishkapant98</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a>, Wikimedia Commons</span></figcaption></figure>
+
 ## Kaun hain Golu Devta?
 
 Kumaon mein Golu Devta ko **nyay ka devta** maana jaata hai. Unhe Gwel, Goril, Goljyu ya Gwalla Devta bhi kehte hain. Manyata hai ki woh Bhagwan Shiv ke Gaur Bhairav roop ke avatar hain aur aaj bhi apne bhakton ke saath nyay karte hain.

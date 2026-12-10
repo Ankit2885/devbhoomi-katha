@@ -12,6 +12,9 @@ keywords: ["हिडिंबा देवी मंदिर मनाली",
 
 मनाली की भीड़-भाड़ से थोड़ा ऊपर, ऊँचे-ऊँचे देवदार के पेड़ों के बीच एक अनोखा मंदिर है। लकड़ी की तीन चौकोर छतें, उनके ऊपर पीतल का शंकु और नक्काशी से भरे दरवाज़े। यह है **हिडिंबा देवी मंदिर**, जिसे स्थानीय लोग **ढूंगरी मंदिर** भी कहते हैं।
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Manali-Hidimba-Devi-Tempel-07-2016-gje.jpg/1280px-Manali-Hidimba-Devi-Tempel-07-2016-gje.jpg" alt="हिडिंबा देवी मंदिर, मनाली" width="1280" height="853" referrerpolicy="no-referrer"><figcaption>हिडिंबा देवी मंदिर, मनाली <span class="credit">· फ़ोटो: <a href="https://commons.wikimedia.org/wiki/File:Manali-Hidimba-Devi-Tempel-07-2016-gje.jpg" target="_blank" rel="noopener nofollow">Gerd Eichmann</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener nofollow">CC BY 4.0</a>, विकिमीडिया कॉमन्स</span></figcaption></figure>
+
 ## कौन थीं हिडिंबा?
 
 महाभारत के अनुसार वनवास के दौरान **पांडव** इस क्षेत्र में आए। यहाँ **हिडिंब** नाम का एक शक्तिशाली राक्षस रहता था, जिसने पांडवों पर हमला किया। **भीम** ने युद्ध में उसे हरा दिया।

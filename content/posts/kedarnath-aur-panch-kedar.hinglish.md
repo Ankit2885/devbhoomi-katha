@@ -5,6 +5,9 @@ excerpt: "Mahabharat ke baad Pandav paap se mukti ke liye Shiv ko khojte hue Him
 
 Samudra tal se lagbhag 3,583 metre ki oonchai par, barfeeli chotiyon ke beech khada **Kedarnath Mandir** barah jyotirlingon mein se ek hai. Lekin yahan Shivling baaki jyotirlingon jaisa nahi — yeh ek **trikoniya pind** hai, jaise kisi bail ki peeth ka koobad. Iske peechhe ek adbhut katha hai.
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Kedarnath_Temple.jpg/1280px-Kedarnath_Temple.jpg" alt="Kedarnath Mandir, Rudraprayag" width="1280" height="853" referrerpolicy="no-referrer"><figcaption>Kedarnath Mandir, Rudraprayag <span class="credit">· Photo: <a href="https://commons.wikimedia.org/wiki/File:Kedarnath_Temple.jpg" target="_blank" rel="noopener nofollow">Shaq774</a>, Public domain, Wikimedia Commons</span></figcaption></figure>
+
 ## Pandav Shiv ko kyon khoj rahe the?
 
 Mahabharat yuddh mein Pandavon ke haathon apne hi bhaiyon aur guruon ki mrityu hui thi. Is paap se mukti ke liye woh **Bhagwan Shiv** ka aashirwad chahte the. Lekin Shiv unse naraaz the aur unhe darshan nahi dena chahte the.

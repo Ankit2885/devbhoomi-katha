@@ -5,6 +5,9 @@ excerpt: "Kedarghati me Kali Ganga ke kinare basa Kalimath mandir Maa Kali ke sa
 
 Kedarnath ke raaste me **Guptkashi** se thoda aage, **Kali Ganga** (jise sthaniya log Saraswati bhi kehte hain) ke kinare ek chhota-sa gaon hai — **Kalimath**. Dekhne me saadharan, par Garhwal me ise Maa Kali ke sabse **jaagrat Siddhpeethon** me gina jaata hai.
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Kalimathmaa.jpg/1280px-Kalimathmaa.jpg" alt="Kalimath Mandir, Rudraprayag" width="1280" height="960" referrerpolicy="no-referrer"><figcaption>Kalimath Mandir, Rudraprayag <span class="credit">· Photo: <a href="https://commons.wikimedia.org/wiki/File:Kalimathmaa.jpg" target="_blank" rel="noopener nofollow">Aloak1</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener nofollow">CC BY-SA 3.0</a>, Wikimedia Commons</span></figcaption></figure>
+
 ## Kahan hai Kalimath?
 
 - **Zila:** Rudraprayag, Uttarakhand (Kedarghati)

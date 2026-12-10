@@ -5,6 +5,9 @@ excerpt: "Kangra Devi ya Nagarkot wali Mata — Himachal ke Kangra shehar ka Baj
 
 Himachal ke **Kangra shehar** me door se hi ek mandir ka **sunehra kalash** chamakta dikhta hai. Pahad ke log ise pyaar se **"Nagarkot wali Mata"** ya **"Kangra Devi"** kehte hain. Ye hai **Maa Bajreshwari (Vajreshwari) Devi** ka dhaam — jise **Nagarkot Dham** bhi kaha jaata hai.
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/0051223_Vajreshwari_Devi_Mandir%2C_Kangra_Himachal_Pradesh_011.jpg/960px-0051223_Vajreshwari_Devi_Mandir%2C_Kangra_Himachal_Pradesh_011.jpg" alt="Bajreshwari Devi Mandir, Kangra" width="960" height="1280" referrerpolicy="no-referrer"><figcaption>Bajreshwari Devi Mandir, Kangra <span class="credit">· Photo: <a href="https://commons.wikimedia.org/wiki/File:0051223_Vajreshwari_Devi_Mandir%2C_Kangra_Himachal_Pradesh_011.jpg" target="_blank" rel="noopener nofollow">Ms Sarah Welch</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener nofollow">CC0</a>, Wikimedia Commons</span></figcaption></figure>
+
 ## Kahan hai Bajreshwari Devi mandir?
 
 - **Sthaan:** Kangra shehar, zila Kangra, Himachal Pradesh

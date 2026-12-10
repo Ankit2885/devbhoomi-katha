@@ -11,6 +11,9 @@ tags: ["जागेश्वर धाम", "अल्मोड़ा", "शि
 
 ऊँचे-ऊँचे **देवदार** के पेड़, उनके बीच बहती छोटी-सी **जटागंगा** नदी, और पत्थर के बने दर्जनों छोटे-बड़े शिखर। अल्मोड़ा ज़िले का **जागेश्वर धाम** पहली नज़र में ही किसी और युग में ले जाता है।
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Jageshwar_temples..JPG/1280px-Jageshwar_temples..JPG" alt="जागेश्वर मंदिर समूह, अल्मोड़ा" width="1280" height="853" referrerpolicy="no-referrer"><figcaption>जागेश्वर मंदिर समूह, अल्मोड़ा <span class="credit">· फ़ोटो: <a href="https://commons.wikimedia.org/wiki/File:Jageshwar_temples..JPG" target="_blank" rel="noopener nofollow">RFIndia</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener nofollow">CC BY-SA 3.0</a>, विकिमीडिया कॉमन्स</span></figcaption></figure>
+
 ## कहाँ है जागेश्वर?
 
 जागेश्वर, **अल्मोड़ा से लगभग 36 किलोमीटर उत्तर-पूर्व** में कुमाऊँ क्षेत्र में है। मंदिर समूह करीब **1,870 मीटर** की ऊँचाई पर, देवदार के जंगल से घिरी **जटागंगा घाटी** में बसा है। अल्मोड़ा–पिथौरागढ़ मार्ग पर **आरतोला** गाँव से एक सड़क अलग होकर यहाँ पहुँचती है।

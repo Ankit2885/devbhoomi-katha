@@ -12,6 +12,9 @@ featured: false
 
 अल्मोड़ा से लगभग 8 किलोमीटर दूर, चीड़ के पेड़ों के बीच एक मंदिर है जहाँ पहुँचते ही घंटियों की आवाज़ आपका स्वागत करती है। छोटी, बड़ी, पीतल की, ताँबे की — हज़ारों घंटियाँ। और उनके बीच बंधे हैं काग़ज़ के टुकड़े, जिन पर लोगों ने अपनी परेशानी लिखी है। यह है **चितई गोलू देवता मंदिर**।
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Entrance_of_Chitai_Golu_Devta_Temple.jpg/960px-Entrance_of_Chitai_Golu_Devta_Temple.jpg" alt="चितई गोलू देवता मंदिर का प्रवेश द्वार, घंटियों से भरा" width="960" height="1440" referrerpolicy="no-referrer"><figcaption>चितई गोलू देवता मंदिर का प्रवेश द्वार, घंटियों से भरा <span class="credit">· फ़ोटो: <a href="https://commons.wikimedia.org/wiki/File:Entrance_of_Chitai_Golu_Devta_Temple.jpg" target="_blank" rel="noopener nofollow">Kanishkapant98</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a>, विकिमीडिया कॉमन्स</span></figcaption></figure>
+
 ## कौन हैं गोलू देवता?
 
 कुमाऊँ में गोलू देवता को **न्याय का देवता** माना जाता है। उन्हें ग्वेल, गोरिल, गोल्ज्यू या ग्वल्ल देवता भी कहते हैं। मान्यता है कि वे भगवान शिव के गौर भैरव रूप के अवतार हैं और आज भी अपने भक्तों के साथ न्याय करते हैं।

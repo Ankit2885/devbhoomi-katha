@@ -15,6 +15,9 @@ sources:
 
 केदारनाथ के रास्ते में **गुप्तकाशी** से थोड़ा आगे, **काली गंगा** (जिसे स्थानीय लोग सरस्वती भी कहते हैं) के किनारे एक छोटा-सा गाँव है — **कालीमठ**। देखने में साधारण, पर गढ़वाल में इसे माँ काली के सबसे **जाग्रत सिद्धपीठों** में गिना जाता है।
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Kalimathmaa.jpg/1280px-Kalimathmaa.jpg" alt="कालीमठ मंदिर, रुद्रप्रयाग" width="1280" height="960" referrerpolicy="no-referrer"><figcaption>कालीमठ मंदिर, रुद्रप्रयाग <span class="credit">· फ़ोटो: <a href="https://commons.wikimedia.org/wiki/File:Kalimathmaa.jpg" target="_blank" rel="noopener nofollow">Aloak1</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener nofollow">CC BY-SA 3.0</a>, विकिमीडिया कॉमन्स</span></figcaption></figure>
+
 ## कहाँ है कालीमठ?
 
 - **ज़िला:** रुद्रप्रयाग, उत्तराखंड (केदारघाटी)

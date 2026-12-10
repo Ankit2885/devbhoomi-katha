@@ -5,6 +5,9 @@ excerpt: "Himachal ke Bilaspur zile me pahad ki choti par basa Shri Naina Devi m
 
 Punjab ke Anandpur Sahib ki or se Himachal me daakhil hote hi door ek oonchi pahadi par safed-sunehra mandir dikhta hai, aur neeche faili hoti hai neeli **Gobind Sagar** jheel. Yahi hai **Shri Naina Devi** — Himachal Pradesh ke **Bilaspur zile** ka sabse bada teerth aur desh ke prasiddh **Shaktipeethon** me se ek.
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Photograph_of_the_Naina_Devi_temple_of_Bilaspur%2C_taken_by_Dhanna_Singh_Chahal_%27Patialvi%27%2C_1934.jpg/1280px-Photograph_of_the_Naina_Devi_temple_of_Bilaspur%2C_taken_by_Dhanna_Singh_Chahal_%27Patialvi%27%2C_1934.jpg" alt="Naina Devi Mandir, Bilaspur — 1934 ki tasveer" width="1280" height="749" referrerpolicy="no-referrer"><figcaption>Naina Devi Mandir, Bilaspur — 1934 ki tasveer <span class="credit">· Photo: <a href="https://commons.wikimedia.org/wiki/File:Photograph_of_the_Naina_Devi_temple_of_Bilaspur%2C_taken_by_Dhanna_Singh_Chahal_%27Patialvi%27%2C_1934.jpg" target="_blank" rel="noopener nofollow">Dhanna Singh Chahal &#x27;Patialvi&#x27;</a>, Public domain, Wikimedia Commons</span></figcaption></figure>
+
 ## Kahan hai Naina Devi mandir?
 
 - **Zila:** Bilaspur, Himachal Pradesh (kasbe ka naam bhi "Naina Devi" hai)

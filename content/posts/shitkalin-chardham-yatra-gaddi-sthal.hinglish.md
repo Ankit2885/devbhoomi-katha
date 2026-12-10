@@ -5,6 +5,9 @@ excerpt: "Kapat band hone ke baad bhi Chardham ki pooja rukti nahi — Bhagwan k
 
 November aate hi Garhwal ke oonche dhaamon par barf ki chadar bichh jaati hai aur **kapat band** ho jaate hain. Par bahut log nahi jaante ki pooja rukti nahi — Bhagwan ki **utsav doli** neeche ke gaon me apne **sheetkalin gaddi sthal** par pahunchti hai aur agle chhah mahine wahin darshan hote hain. Isi ko **Sheetkalin Chardham Yatra** kaha jaata hai.
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/005232023_Omkareshwar_temple%2C_Ukhimath_Uttarakhand_045.jpg/1280px-005232023_Omkareshwar_temple%2C_Ukhimath_Uttarakhand_045.jpg" alt="Omkareshwar Mandir, Ukhimath — Baba Kedar ki sheetkalin gaddi" width="1280" height="960" referrerpolicy="no-referrer"><figcaption>Omkareshwar Mandir, Ukhimath — Baba Kedar ki sheetkalin gaddi <span class="credit">· Photo: <a href="https://commons.wikimedia.org/wiki/File:005232023_Omkareshwar_temple%2C_Ukhimath_Uttarakhand_045.jpg" target="_blank" rel="noopener nofollow">Ms Sarah Welch</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener nofollow">CC0</a>, Wikimedia Commons</span></figcaption></figure>
+
 ## Kaun-sa dhaam, sardiyon me kahan?
 
 | Dhaam | Sheetkalin gaddi sthal | Zila |

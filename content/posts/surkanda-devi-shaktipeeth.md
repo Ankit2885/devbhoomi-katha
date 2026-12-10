@@ -12,6 +12,9 @@ keywords: ["सुरकंडा देवी मंदिर", "surkanda devi 
 
 मसूरी से धनौल्टी की ओर बढ़ते हुए, पहाड़ की एक ऊँची चोटी पर लाल ध्वज लहराता दिखता है। यह है **माँ सुरकंडा देवी** का मंदिर — **टिहरी गढ़वाल** का प्रसिद्ध **सिद्धपीठ**।
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Surkanda_devi_temple%2CDhanaulti%2CIndia.JPG/1280px-Surkanda_devi_temple%2CDhanaulti%2CIndia.JPG" alt="सुरकंडा देवी मंदिर, धनौल्टी" width="1280" height="960" referrerpolicy="no-referrer"><figcaption>सुरकंडा देवी मंदिर, धनौल्टी <span class="credit">· फ़ोटो: <a href="https://commons.wikimedia.org/wiki/File:Surkanda_devi_temple%2CDhanaulti%2CIndia.JPG" target="_blank" rel="noopener nofollow">Lucky Shalini</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener nofollow">CC BY-SA 3.0</a>, विकिमीडिया कॉमन्स</span></figcaption></figure>
+
 ## कहाँ है मंदिर?
 
 सुरकंडा देवी मंदिर **टिहरी गढ़वाल ज़िले** में **धनौल्टी** के पास, लगभग **2,756 मीटर** की ऊँचाई पर है। साफ़ मौसम में यहाँ से हिमालय की बर्फ़ीली चोटियों की लंबी कतार दिखाई देती है।

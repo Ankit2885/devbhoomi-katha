@@ -5,6 +5,9 @@ excerpt: "16 June 2013 ko Dhari Devi ki murti apne sthaan se hatayi gayi aur usi
 
 Srinagar (Garhwal) se kuch kilometre aage, **Alaknanda nadi** ke beech ek chattan par viraajmaan hain **Maa Dhari Devi**. Garhwal ke log unhe **Chardham ki rakshak** maante hain. 2013 ke baad yeh mandir poore desh mein charcha ka vishay ban gaya. Kyon? Aaiye samajhte hain.
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/Dhari_Devi_Temple_Scenic_View.jpg/1280px-Dhari_Devi_Temple_Scenic_View.jpg" alt="Alaknanda ke beech Dhari Devi Mandir" width="1280" height="720" referrerpolicy="no-referrer"><figcaption>Alaknanda ke beech Dhari Devi Mandir <span class="credit">· Photo: <a href="https://commons.wikimedia.org/wiki/File:Dhari_Devi_Temple_Scenic_View.jpg" target="_blank" rel="noopener nofollow">Wiki maddymadhavan</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a>, Wikimedia Commons</span></figcaption></figure>
+
 ## Manyata kya hai?
 
 Lok manyata ke anusaar Dhari Devi ki murti ka **upari bhaag** yahan pooja jaata hai, jabki **nichla bhaag** Kalimath mein maana jaata hai. Kaha jaata hai ki Devi din mein teen roop badalti hain — subah kanya, dopahar yuvati aur shaam ko vriddha.

@@ -5,6 +5,9 @@ excerpt: "16 November 2026 ki raat 9:37 baje Badrinath Dham ke kapaat sheetkaal 
 
 **Chamoli, Garhwal.** Bhagwan **Badri Vishal** ke dhaam **Badrinath** ke kapaat **Somvaar, 16 November 2026** ki raat **9 bajkar 37 minute** par vaidik mantrochchaar ke saath **sheetkaal ke liye band** kar diye gaye. Iske saath hi is saal ki **Chardham Yatra** poori ho gayi.
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Badrinath_Temple%2C_Uttarakhand_%28Photo-_Vishwanath_Negi%29.jpg/1280px-Badrinath_Temple%2C_Uttarakhand_%28Photo-_Vishwanath_Negi%29.jpg" alt="Badrinath Mandir, Chamoli" width="1280" height="763" referrerpolicy="no-referrer"><figcaption>Badrinath Mandir, Chamoli <span class="credit">· Photo: <a href="https://commons.wikimedia.org/wiki/File:Badrinath_Temple%2C_Uttarakhand_%28Photo-_Vishwanath_Negi%29.jpg" target="_blank" rel="noopener nofollow">Vishwanath Negi</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener nofollow">CC BY 4.0</a>, Wikimedia Commons</span></figcaption></figure>
+
 ## Is saal record shraddhalu
 
 Media reports ke anusaar is yatra season mein kareeb **23 lakh** shraddhaluon ne Badrinath Dham ke darshan kiye. Kapaat is baar lagbhag **207 din** khule rahe.

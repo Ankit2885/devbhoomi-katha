@@ -19,6 +19,9 @@ sources:
 
 नवंबर आते ही गढ़वाल के ऊँचे धामों पर बर्फ़ की चादर बिछ जाती है और **कपाट बंद** हो जाते हैं। पर बहुत लोग नहीं जानते कि पूजा रुकती नहीं — भगवान की **उत्सव डोली** नीचे के गाँवों में अपने **शीतकालीन गद्दी स्थल** पर पहुँचती है और अगले छह महीने वहीं दर्शन होते हैं। इसी को **शीतकालीन चारधाम यात्रा** कहा जाता है।
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/005232023_Omkareshwar_temple%2C_Ukhimath_Uttarakhand_045.jpg/1280px-005232023_Omkareshwar_temple%2C_Ukhimath_Uttarakhand_045.jpg" alt="ओंकारेश्वर मंदिर, ऊखीमठ — बाबा केदार की शीतकालीन गद्दी" width="1280" height="960" referrerpolicy="no-referrer"><figcaption>ओंकारेश्वर मंदिर, ऊखीमठ — बाबा केदार की शीतकालीन गद्दी <span class="credit">· फ़ोटो: <a href="https://commons.wikimedia.org/wiki/File:005232023_Omkareshwar_temple%2C_Ukhimath_Uttarakhand_045.jpg" target="_blank" rel="noopener nofollow">Ms Sarah Welch</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener nofollow">CC0</a>, विकिमीडिया कॉमन्स</span></figcaption></figure>
+
 ## कौन-सा धाम, सर्दियों में कहाँ?
 
 | धाम | शीतकालीन गद्दी स्थल | ज़िला |

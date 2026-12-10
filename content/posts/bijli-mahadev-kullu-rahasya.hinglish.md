@@ -5,6 +5,9 @@ excerpt: "Kullu ghati ke upar 2,460 metre par base Bijli Mahadev mandir mein man
 
 Kullu ghati ke upar ek pahad ki choti par lakdi ka chhota-sa mandir hai, jiske saamne **devdar ka ek bahut ooncha stambh** khada hai. Ek taraf **Kullu ghati**, doosri taraf **Parvati ghati**. Yeh hai **Bijli Mahadev** — jahan ki sabse badi manyata hai ki **aasmaan se bijli seedhe Shivling par girti hai**.
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Bijli_Mahadev.jpg/1280px-Bijli_Mahadev.jpg" alt="Bijli Mahadev, Kullu" width="1280" height="960" referrerpolicy="no-referrer"><figcaption>Bijli Mahadev, Kullu <span class="credit">· Photo: <a href="https://commons.wikimedia.org/wiki/File:Bijli_Mahadev.jpg" target="_blank" rel="noopener nofollow">Ashish Sharma</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a>, Wikimedia Commons</span></figcaption></figure>
+
 ## Kahan hai Bijli Mahadev?
 
 Mandir Himachal Pradesh ke **Kullu** zile mein **Kashawri gaon** ke paas, lagbhag **2,460 metre** ki oonchai par hai. Sadak khatam hone ke baad kareeb **3 kilometre** ka paidal raasta hai. Trekking pasand karne wale **Naggar** ki taraf se **Jana gaon** hote hue devdar ke ghane junglon se bhi yahan pahunchte hain.

@@ -15,6 +15,9 @@ sources:
 
 शिमला से किन्नौर की ओर सतलुज घाटी में बढ़ते हुए, **रामपुर बुशहर** के ऊपर पहाड़ पर बसा है छोटा-सा कस्बा **सराहन**। यहाँ देवदार और सेब के बागानों के बीच खड़ी हैं लकड़ी और पत्थर की दो ऊँची मीनारें — यह है **माँ भीमाकाली का मंदिर**, पुराने **बुशहर राज्य** के राजाओं की **कुलदेवी** का धाम।
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Sarahan-Bhimakali-01-2016-gje.jpg/1280px-Sarahan-Bhimakali-01-2016-gje.jpg" alt="भीमाकाली मंदिर, सराहन" width="1280" height="853" referrerpolicy="no-referrer"><figcaption>भीमाकाली मंदिर, सराहन <span class="credit">· फ़ोटो: <a href="https://commons.wikimedia.org/wiki/File:Sarahan-Bhimakali-01-2016-gje.jpg" target="_blank" rel="noopener nofollow">Gerd Eichmann</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener nofollow">CC BY 4.0</a>, विकिमीडिया कॉमन्स</span></figcaption></figure>
+
 ## कहाँ है भीमाकाली मंदिर?
 
 - **स्थान:** सराहन, ज़िला शिमला, हिमाचल प्रदेश

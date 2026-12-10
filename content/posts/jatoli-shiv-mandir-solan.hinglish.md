@@ -5,6 +5,9 @@ excerpt: "Himachal ke Solan me pahadi par khada Jatoli Shiv mandir apni oonchai 
 
 Solan shehar se Rajgarh road ki or badhte hue, devdaar ke pedon ke upar ek bahut ooncha shikhar dikhta hai. Paas pahunchne par pata chalta hai ki ye koi sadiyon purana mandir nahi, balki aaj ke samay me bhakton ki mehnat se bana ek bhavya Shivdhaam hai — **Jatoli Shiv Mandir**.
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Jatoli_Shiv_Temple_Shikhar.jpg/960px-Jatoli_Shiv_Temple_Shikhar.jpg" alt="Jatoli Shiv Mandir ka shikhar, Solan" width="960" height="1274" referrerpolicy="no-referrer"><figcaption>Jatoli Shiv Mandir ka shikhar, Solan <span class="credit">· Photo: <a href="https://commons.wikimedia.org/wiki/File:Jatoli_Shiv_Temple_Shikhar.jpg" target="_blank" rel="noopener nofollow">Frostbound Raven</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a>, Wikimedia Commons</span></figcaption></figure>
+
 ## Kahan hai Jatoli mandir?
 
 - **Sthaan:** Jatoli, zila Solan, Himachal Pradesh (Solan-Rajgarh road ki or)

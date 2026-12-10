@@ -15,6 +15,9 @@ sources:
 
 पंजाब के आनंदपुर साहिब की ओर से हिमाचल में दाख़िल होते ही दूर एक ऊँची पहाड़ी पर सफ़ेद-सुनहरा मंदिर दिखता है, और नीचे फैली होती है नीली **गोबिंद सागर** झील। यही है **श्री नैना देवी** — हिमाचल प्रदेश के **बिलासपुर ज़िले** का सबसे बड़ा तीर्थ और देश के प्रसिद्ध **शक्तिपीठों** में से एक।
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Photograph_of_the_Naina_Devi_temple_of_Bilaspur%2C_taken_by_Dhanna_Singh_Chahal_%27Patialvi%27%2C_1934.jpg/1280px-Photograph_of_the_Naina_Devi_temple_of_Bilaspur%2C_taken_by_Dhanna_Singh_Chahal_%27Patialvi%27%2C_1934.jpg" alt="नैना देवी मंदिर, बिलासपुर — 1934 की तस्वीर" width="1280" height="749" referrerpolicy="no-referrer"><figcaption>नैना देवी मंदिर, बिलासपुर — 1934 की तस्वीर <span class="credit">· फ़ोटो: <a href="https://commons.wikimedia.org/wiki/File:Photograph_of_the_Naina_Devi_temple_of_Bilaspur%2C_taken_by_Dhanna_Singh_Chahal_%27Patialvi%27%2C_1934.jpg" target="_blank" rel="noopener nofollow">Dhanna Singh Chahal &#x27;Patialvi&#x27;</a>, सार्वजनिक डोमेन, विकिमीडिया कॉमन्स</span></figcaption></figure>
+
 ## कहाँ है नैना देवी मंदिर?
 
 - **ज़िला:** बिलासपुर, हिमाचल प्रदेश (कस्बे का नाम भी "नैना देवी" है)

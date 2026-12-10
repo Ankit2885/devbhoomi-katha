@@ -12,6 +12,9 @@ keywords: ["नंदा देवी राजजात", "nanda devi raj jat y
 
 उत्तराखंड में **माँ नंदा** सिर्फ़ देवी नहीं, घर की **बेटी** हैं। गढ़वाल और कुमाऊँ — दोनों उन्हें अपनी ध्याण (विवाहित बेटी) मानते हैं। और जब बेटी मायके से ससुराल जाती है, तो पूरा गाँव उसे विदा करने जाता है। यही है **नंदा देवी राजजात**।
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Nanda_Badi_Jat-Raj_Jat_2026_at_Bedni_Bugyal..jpg/1280px-Nanda_Badi_Jat-Raj_Jat_2026_at_Bedni_Bugyal..jpg" alt="बेदनी बुग्याल में नंदा बड़ी जात / राजजात 2026 का पड़ाव" width="1280" height="853" referrerpolicy="no-referrer"><figcaption>बेदनी बुग्याल में नंदा बड़ी जात / राजजात 2026 का पड़ाव <span class="credit">· फ़ोटो: <a href="https://commons.wikimedia.org/wiki/File:Nanda_Badi_Jat-Raj_Jat_2026_at_Bedni_Bugyal..jpg" target="_blank" rel="noopener nofollow">Rajat7878</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener nofollow">CC0</a>, विकिमीडिया कॉमन्स</span></figcaption></figure>
+
 ## कथा क्या है?
 
 मान्यता है कि माँ नंदा का विवाह भगवान शिव से हुआ और उनका ससुराल **कैलाश** है। एक बार वे अपने मायके आईं। कुछ समय बाद उन्हें ससुराल लौटना था। तब पूरे क्षेत्र के लोगों ने गाजे-बाजे के साथ उन्हें हिमालय तक छोड़ने का संकल्प लिया।

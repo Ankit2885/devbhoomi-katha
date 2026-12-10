@@ -12,6 +12,9 @@ keywords: ["बिजली महादेव मंदिर", "bijli mahadev 
 
 कुल्लू घाटी के ऊपर एक पहाड़ की चोटी पर लकड़ी का छोटा-सा मंदिर है, जिसके सामने **देवदार का एक बहुत ऊँचा स्तंभ** खड़ा है। एक तरफ़ **कुल्लू घाटी**, दूसरी तरफ़ **पार्वती घाटी**। यह है **बिजली महादेव** — जहाँ की सबसे बड़ी मान्यता है कि **आसमान से बिजली सीधे शिवलिंग पर गिरती है**।
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Bijli_Mahadev.jpg/1280px-Bijli_Mahadev.jpg" alt="बिजली महादेव, कुल्लू" width="1280" height="960" referrerpolicy="no-referrer"><figcaption>बिजली महादेव, कुल्लू <span class="credit">· फ़ोटो: <a href="https://commons.wikimedia.org/wiki/File:Bijli_Mahadev.jpg" target="_blank" rel="noopener nofollow">Ashish Sharma</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a>, विकिमीडिया कॉमन्स</span></figcaption></figure>
+
 ## कहाँ है बिजली महादेव?
 
 मंदिर हिमाचल प्रदेश के **कुल्लू** ज़िले में **काशावरी गाँव** के पास, लगभग **2,460 मीटर** की ऊँचाई पर है। सड़क ख़त्म होने के बाद करीब **3 किलोमीटर** का पैदल रास्ता है। ट्रेकिंग पसंद करने वाले **नग्गर** की तरफ़ से **जाणा गाँव** होते हुए देवदार के घने जंगलों से भी यहाँ पहुँचते हैं।

@@ -15,6 +15,9 @@ sources:
 
 सोलन शहर से राजगढ़ रोड की ओर बढ़ते हुए, देवदार के पेड़ों के ऊपर एक बहुत ऊँचा शिखर दिखता है। पास पहुँचने पर पता चलता है कि यह कोई सदियों पुराना मंदिर नहीं, बल्कि आज के समय में भक्तों की मेहनत से बना एक भव्य शिवधाम है — **जटोली शिव मंदिर**।
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Jatoli_Shiv_Temple_Shikhar.jpg/960px-Jatoli_Shiv_Temple_Shikhar.jpg" alt="जटोली शिव मंदिर का शिखर, सोलन" width="960" height="1274" referrerpolicy="no-referrer"><figcaption>जटोली शिव मंदिर का शिखर, सोलन <span class="credit">· फ़ोटो: <a href="https://commons.wikimedia.org/wiki/File:Jatoli_Shiv_Temple_Shikhar.jpg" target="_blank" rel="noopener nofollow">Frostbound Raven</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a>, विकिमीडिया कॉमन्स</span></figcaption></figure>
+
 ## कहाँ है जटोली मंदिर?
 
 - **स्थान:** जटोली, ज़िला सोलन, हिमाचल प्रदेश (सोलन-राजगढ़ रोड की ओर)

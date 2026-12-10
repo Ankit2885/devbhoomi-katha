@@ -14,6 +14,9 @@ keywords: ["तुंगनाथ मंदिर", "tungnath temple", "दु�
 
 "तुंगनाथ" का अर्थ है — **चोटियों के स्वामी**।
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Tungnath_temple_2.jpg/1280px-Tungnath_temple_2.jpg" alt="तुंगनाथ मंदिर" width="1280" height="960" referrerpolicy="no-referrer"><figcaption>तुंगनाथ मंदिर <span class="credit">· फ़ोटो: <a href="https://commons.wikimedia.org/wiki/File:Tungnath_temple_2.jpg" target="_blank" rel="noopener nofollow">Varun Shiv Kapur</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener nofollow">CC BY 2.0</a>, विकिमीडिया कॉमन्स</span></figcaption></figure>
+
 ## पांडवों से जुड़ी कथा
 
 महाभारत युद्ध के बाद पांडव अपने ही भाइयों की हत्या के पाप से मुक्ति के लिए भगवान शिव को खोज रहे थे। शिव उनसे बचने के लिए बैल का रूप लेकर हिमालय में छिप गए। भीम ने बैल को पहचान लिया और जब वह धरती में समाने लगा, तो उसके अंग अलग-अलग जगह प्रकट हुए।

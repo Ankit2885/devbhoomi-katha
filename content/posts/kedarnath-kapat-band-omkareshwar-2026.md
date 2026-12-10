@@ -17,6 +17,9 @@ sources:
 
 **रुद्रप्रयाग, गढ़वाल।** विश्व प्रसिद्ध **केदारनाथ धाम** के कपाट **बुधवार, 11 नवंबर 2026** को **भैया दूज** के पावन दिन, सुबह लगभग **साढ़े छह बजे** वैदिक मंत्रोच्चार और विधि-विधान के साथ **शीतकाल के लिए बंद** कर दिए गए।
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/005232023_Omkareshwar_temple%2C_Ukhimath_Uttarakhand_045.jpg/1280px-005232023_Omkareshwar_temple%2C_Ukhimath_Uttarakhand_045.jpg" alt="ओंकारेश्वर मंदिर, ऊखीमठ — बाबा केदार की शीतकालीन गद्दी" width="1280" height="960" referrerpolicy="no-referrer"><figcaption>ओंकारेश्वर मंदिर, ऊखीमठ — बाबा केदार की शीतकालीन गद्दी <span class="credit">· फ़ोटो: <a href="https://commons.wikimedia.org/wiki/File:005232023_Omkareshwar_temple%2C_Ukhimath_Uttarakhand_045.jpg" target="_blank" rel="noopener nofollow">Ms Sarah Welch</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener nofollow">CC0</a>, विकिमीडिया कॉमन्स</span></figcaption></figure>
+
 ## डोली पहुँची ओंकारेश्वर मंदिर
 
 कपाट बंद होने के बाद **बाबा केदार की पंचमुखी उत्सव डोली** हज़ारों भक्तों के जयकारों के बीच अपने शीतकालीन पड़ाव के लिए रवाना हुई। रास्ते के पड़ावों से होते हुए डोली **13 नवंबर** को **ऊखीमठ** के **ओंकारेश्वर मंदिर** पहुँची और वहाँ विराजमान हुई।

@@ -12,6 +12,9 @@ keywords: ["केदारनाथ की कथा", "panch kedar", "पं�
 
 समुद्र तल से लगभग 3,583 मीटर की ऊँचाई पर, बर्फ़ीली चोटियों के बीच खड़ा **केदारनाथ मंदिर** बारह ज्योतिर्लिंगों में से एक है। लेकिन यहाँ शिवलिंग बाकी ज्योतिर्लिंगों जैसा नहीं — यह एक **त्रिकोणीय पिंड** है, जैसे किसी बैल की पीठ का कूबड़। इसके पीछे एक अद्भुत कथा है।
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Kedarnath_Temple.jpg/1280px-Kedarnath_Temple.jpg" alt="केदारनाथ मंदिर, रुद्रप्रयाग" width="1280" height="853" referrerpolicy="no-referrer"><figcaption>केदारनाथ मंदिर, रुद्रप्रयाग <span class="credit">· फ़ोटो: <a href="https://commons.wikimedia.org/wiki/File:Kedarnath_Temple.jpg" target="_blank" rel="noopener nofollow">Shaq774</a>, सार्वजनिक डोमेन, विकिमीडिया कॉमन्स</span></figcaption></figure>
+
 ## पांडव शिव को क्यों खोज रहे थे?
 
 महाभारत युद्ध में पांडवों के हाथों अपने ही भाइयों और गुरुओं की मृत्यु हुई थी। इस पाप से मुक्ति के लिए वे **भगवान शिव** का आशीर्वाद चाहते थे। लेकिन शिव उनसे नाराज़ थे और उन्हें दर्शन नहीं देना चाहते थे।

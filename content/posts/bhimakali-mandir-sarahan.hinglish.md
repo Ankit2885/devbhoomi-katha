@@ -5,6 +5,9 @@ excerpt: "Shimla se kareeb 180 kilometre door Sarahan ka Bhimakali mandir apni j
 
 Shimla se Kinnaur ki or Satluj ghaati me badhte hue, **Rampur Bushahr** ke upar pahad par basa hai chhota-sa kasba **Sarahan**. Yahan devdaar aur seb ke baagaanon ke beech khadi hain lakdi aur patthar ki do oonchi meenarein — ye hai **Maa Bhimakali ka mandir**, purane **Bushahr rajya** ke rajaon ki **Kuldevi** ka dhaam.
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Sarahan-Bhimakali-01-2016-gje.jpg/1280px-Sarahan-Bhimakali-01-2016-gje.jpg" alt="Bhimakali Mandir, Sarahan" width="1280" height="853" referrerpolicy="no-referrer"><figcaption>Bhimakali Mandir, Sarahan <span class="credit">· Photo: <a href="https://commons.wikimedia.org/wiki/File:Sarahan-Bhimakali-01-2016-gje.jpg" target="_blank" rel="noopener nofollow">Gerd Eichmann</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener nofollow">CC BY 4.0</a>, Wikimedia Commons</span></figcaption></figure>
+
 ## Kahan hai Bhimakali mandir?
 
 - **Sthaan:** Sarahan, zila Shimla, Himachal Pradesh

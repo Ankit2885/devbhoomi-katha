@@ -5,6 +5,9 @@ excerpt: "Devdar ke Dhungri van mein 1553 mein bana Hidimba Devi mandir Manali k
 
 Manali ki bheed-bhaad se thoda upar, oonche-oonche devdar ke pedon ke beech ek anokha mandir hai. Lakdi ki teen chaukor chhatein, unke upar peetal ka shanku aur nakkashi se bhare darwaze. Yeh hai **Hidimba Devi Mandir**, jise sthaniya log **Dhungri Mandir** bhi kehte hain.
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Manali-Hidimba-Devi-Tempel-07-2016-gje.jpg/1280px-Manali-Hidimba-Devi-Tempel-07-2016-gje.jpg" alt="Hidimba Devi Mandir, Manali" width="1280" height="853" referrerpolicy="no-referrer"><figcaption>Hidimba Devi Mandir, Manali <span class="credit">· Photo: <a href="https://commons.wikimedia.org/wiki/File:Manali-Hidimba-Devi-Tempel-07-2016-gje.jpg" target="_blank" rel="noopener nofollow">Gerd Eichmann</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener nofollow">CC BY 4.0</a>, Wikimedia Commons</span></figcaption></figure>
+
 ## Kaun thin Hidimba?
 
 Mahabharat ke anusaar vanvaas ke dauraan **Pandav** is kshetra mein aaye. Yahan **Hidimb** naam ka ek shaktishaali rakshas rehta tha, jisne Pandavon par hamla kiya. **Bheem** ne yuddh mein use hara diya.

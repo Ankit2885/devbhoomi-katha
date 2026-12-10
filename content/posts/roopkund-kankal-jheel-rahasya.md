@@ -12,6 +12,9 @@ keywords: ["रूपकुंड झील का रहस्य", "roopkund l
 
 हिमालय में **त्रिशूल** और **नंदा घुंघटी** चोटियों के बीच, बहुत ऊँचाई पर एक छोटी-सी झील है — **रूपकुंड**। साल के ज़्यादातर महीने यह बर्फ़ से जमी रहती है। लेकिन जब गर्मियों में बर्फ़ पिघलती है, तो पानी के किनारे और तल पर **इंसानी कंकाल** दिखाई देने लगते हैं। इसीलिए इसे **"कंकाल झील"** या **"रहस्य झील"** भी कहा जाता है।
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/Roopkund_-_The_Mystery_Lake.jpg/1280px-Roopkund_-_The_Mystery_Lake.jpg" alt="रूपकुंड झील" width="1280" height="851" referrerpolicy="no-referrer"><figcaption>रूपकुंड झील <span class="credit">· फ़ोटो: <a href="https://commons.wikimedia.org/wiki/File:Roopkund_-_The_Mystery_Lake.jpg" target="_blank" rel="noopener nofollow">Shubhamrathod15</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener nofollow">CC BY-SA 4.0</a>, विकिमीडिया कॉमन्स</span></figcaption></figure>
+
 ## कंकाल कब मिले?
 
 1942 में नंदा देवी क्षेत्र के एक वन रेंजर **हरि किशन मधवाल** ने यहाँ कंकाल देखे। उस समय दूसरा विश्व युद्ध चल रहा था, इसलिए अंग्रेज़ अफ़सरों को पहले डर हुआ कि ये कहीं छिपकर आए जापानी सैनिक तो नहीं। लेकिन जाँच में पता चला कि कंकाल उससे कहीं ज़्यादा पुराने हैं।

@@ -5,6 +5,9 @@ excerpt: "Bhaiya Dooj, 11 November 2026 ko Kedarnath Dham ke kapaat sheetkaal ke
 
 **Rudraprayag, Garhwal.** Vishwa prasiddh **Kedarnath Dham** ke kapaat **Budhvaar, 11 November 2026** ko **Bhaiya Dooj** ke paavan din, subah lagbhag **saadhe chhah baje** vaidik mantrochchaar aur vidhi-vidhaan ke saath **sheetkaal ke liye band** kar diye gaye.
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/005232023_Omkareshwar_temple%2C_Ukhimath_Uttarakhand_045.jpg/1280px-005232023_Omkareshwar_temple%2C_Ukhimath_Uttarakhand_045.jpg" alt="Omkareshwar Mandir, Ukhimath — Baba Kedar ki sheetkalin gaddi" width="1280" height="960" referrerpolicy="no-referrer"><figcaption>Omkareshwar Mandir, Ukhimath — Baba Kedar ki sheetkalin gaddi <span class="credit">· Photo: <a href="https://commons.wikimedia.org/wiki/File:005232023_Omkareshwar_temple%2C_Ukhimath_Uttarakhand_045.jpg" target="_blank" rel="noopener nofollow">Ms Sarah Welch</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener nofollow">CC0</a>, Wikimedia Commons</span></figcaption></figure>
+
 ## Doli pahunchi Omkareshwar Mandir
 
 Kapaat band hone ke baad **Baba Kedar ki Panchmukhi utsav doli** hazaron bhakton ke jaykaron ke beech apne sheetkaleen padaav ke liye ravana hui. Raaste ke padaavon se hote hue doli **13 November** ko **Ukhimath** ke **Omkareshwar Mandir** pahunchi aur wahan viraajmaan hui.

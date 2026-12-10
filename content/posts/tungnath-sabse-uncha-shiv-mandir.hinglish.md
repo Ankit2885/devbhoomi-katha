@@ -7,6 +7,9 @@ Garhwal ke Rudraprayag zile mein, bugyalon aur buraansh ke jungle ke upar ek chh
 
 "Tungnath" ka arth hai — **chotiyon ke swami**.
 
+
+<figure class="photo"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Tungnath_temple_2.jpg/1280px-Tungnath_temple_2.jpg" alt="Tungnath Mandir" width="1280" height="960" referrerpolicy="no-referrer"><figcaption>Tungnath Mandir <span class="credit">· Photo: <a href="https://commons.wikimedia.org/wiki/File:Tungnath_temple_2.jpg" target="_blank" rel="noopener nofollow">Varun Shiv Kapur</a>, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener nofollow">CC BY 2.0</a>, Wikimedia Commons</span></figcaption></figure>
+
 ## Pandavon se judi katha
 
 Mahabharat yuddh ke baad Pandav apne hi bhaiyon ki hatya ke paap se mukti ke liye Bhagwan Shiv ko khoj rahe the. Shiv unse bachne ke liye bail ka roop lekar Himalaya mein chhip gaye. Bheem ne bail ko pehchaan liya aur jab woh dharti mein samaane laga, to uske ang alag-alag jagah prakat hue.
