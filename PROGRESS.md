@@ -2,6 +2,10 @@
 
 Newest first. Add an entry for every significant change (see `CLAUDE.md`).
 
+## 2026-12-11 — Real temple photos (Wikimedia Commons, free licenses)
+- **Added:** one real, credited photo in 18 posts (both Hindi and Hinglish): Kedarnath, Tungnath, Surkanda, Hidimba, Bijli Mahadev, Naina Devi (1934 photo), Bajreshwari, Kalimath, Dhari Devi, Bhimakali, Omkareshwar Ukhimath (Kedarnath news + winter Chardham), Badrinath, Roopkund, Nanda Raj Jat 2026 (Bedni Bugyal), Chitai Golu Devta, Jageshwar, Jatoli. Licenses: CC0 / Public domain / CC BY 2.0-4.0 / CC BY-SA 3.0-4.0, each with author + license link in the caption. Hotlinked from upload.wikimedia.org (our cloud/device can't download from Wikimedia; GitHub's page blocks cross-site fetch). CSS `.prose figure.photo`.
+- **Not found on Commons:** Daat Kali (only a photo of a public figure — skipped), Kamleshwar Mahadev Srinagar. No video B-roll added (Commons videos are large WebM files).
+
 ## 2026-12-10 — Owner post: देवभूमि का बिगड़ा संतुलन
 - **Added:** कुलबीर सिंह रावत का लेख *देवभूमि का बिगड़ा संतुलन: परंपराओं की अनदेखी और देवी न्याय — एक चेतावनी* (as written; only typo fixes, headings, bold, byline, "निजी विचार" line) + Hinglish version, cover + inline graphic; now the featured post (old one set `featured: false`).
 - **Owner decision:** no links between creatorkitly.com and katha; katha stays on katha.creatorkitly.com (no own domain).
