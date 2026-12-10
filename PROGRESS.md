@@ -2,6 +2,10 @@
 
 Newest first. Add an entry for every significant change (see `CLAUDE.md`).
 
+## 2026-12-10 — Owner post: देवभूमि का बिगड़ा संतुलन
+- **Added:** कुलबीर सिंह रावत का लेख *देवभूमि का बिगड़ा संतुलन: परंपराओं की अनदेखी और देवी न्याय — एक चेतावनी* (as written; only typo fixes, headings, bold, byline, "निजी विचार" line) + Hinglish version, cover + inline graphic; now the featured post (old one set `featured: false`).
+- **Owner decision:** no links between creatorkitly.com and katha; katha stays on katha.creatorkitly.com (no own domain).
+
 ## 2026-12-09 — Still not indexed by Google → IndexNow for Bing/DuckDuckGo
 - **Found:** Google re-crawled the fixed pages on 29 Nov but kept them "Crawled – currently not indexed"; the validation started 29 Nov **failed on 1 Dec** (75 URLs across creatorkitly.com + katha). Sitemap, canonical, robots and rendering are all fine, so this is Google's quality/trust call on a new subdomain with no outside links (URL Inspection: "Referring page: none detected").
 - **Changed:** IndexNow — key file `public/2cf13ce068863fc69ff65893769acfe6.txt`, `lib/indexnow.js`, route `/api/indexnow?k=<key>` that posts all sitemap URLs to api.indexnow.org (Bing, DuckDuckGo, Yahoo, Yandex, Seznam, Naver).
