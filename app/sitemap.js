@@ -10,10 +10,9 @@ export default function sitemap() {
       changeFrequency: "monthly",
       images: p.images.map((i) => `${site.url}${i}`),
     };
-    const hi = { ...base, url: `${site.url}/katha/${p.slug}`, priority: 0.8 };
-    return p.hasHg ? [hi, { ...base, url: `${site.url}/katha/${p.slug}/hinglish`, priority: 0.6 }] : [hi];
+    return [{ ...base, url: `${site.url}/katha/${p.slug}`, priority: 0.8 }];
   });
-  const cats = categories.map((c) => ({ url: `${site.url}/shreni/${c.slug}`, lastModified: newest, changeFrequency: "weekly", priority: 0.6 }));
+  const cats = categories.filter((c) => posts.filter((p) => p.category === c.slug).length >= 3).map((c) => ({ url: `${site.url}/shreni/${c.slug}`, lastModified: newest, changeFrequency: "weekly", priority: 0.6 }));
   return [
     { url: `${site.url}/`, lastModified: newest, changeFrequency: "daily", priority: 1 },
     { url: `${site.url}/kathayen`, lastModified: newest, changeFrequency: "daily", priority: 0.7 },

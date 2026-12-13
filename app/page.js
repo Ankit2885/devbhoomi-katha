@@ -7,6 +7,8 @@ import PopularPosts from "@/components/PopularPosts";
 import T from "@/components/T";
 import { Bell, Diya, AipanMandala, Divider } from "@/components/Ornaments";
 
+export const metadata = { alternates: { canonical: "/" } };
+
 export default function Home() {
   const posts = getAllPosts();
   const featured = posts.find((p) => p.featured) || posts[0];

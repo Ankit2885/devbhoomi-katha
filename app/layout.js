@@ -42,7 +42,6 @@ export const metadata = {
     ],
     apple: [{ url: "/apple-icon.png", sizes: "180x180" }],
   },
-  alternates: { canonical: "/" },
 };
 
 export const viewport = { themeColor: "#a5302a" };
