@@ -21,6 +21,8 @@ export async function generateMetadata({ params }) {
     title,
     description,
     alternates: { canonical: path },
+    // Hindi लेख का ही रोमन लिपि में रूप है — पढ़ने वालों के लिए, Google index के लिए नहीं
+    robots: { index: false, follow: true },
     openGraph: {
       title,
       description,
