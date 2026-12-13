@@ -9,10 +9,20 @@ export function generateStaticParams() {
   return categories.map((c) => ({ slug: c.slug }));
 }
 
+// 3 से कम कथाओं वाली श्रेणी पतला पेज है — Google को noindex, पढ़ने वालों के लिए खुला
+const MIN_POSTS_TO_INDEX = 3;
+
 export async function generateMetadata({ params }) {
   const { slug } = await params;
   const c = categories.find((x) => x.slug === slug);
-  return c ? { title: c.hi, description: c.descHi } : {};
+  if (!c) return {};
+  const count = getAllPosts().filter((p) => p.category === slug).length;
+  return {
+    title: `${c.hi} — गढ़वाल, हिमाचल और उत्तराखंड`,
+    description: `${c.descHi}। देवभूमि कथा पर ${c.hi} श्रेणी की ${count} कथाएँ पढ़ें।`,
+    alternates: { canonical: `/shreni/${c.slug}` },
+    ...(count < MIN_POSTS_TO_INDEX ? { robots: { index: false, follow: true } } : {}),
+  };
 }
 
 export default async function CategoryPage({ params }) {
