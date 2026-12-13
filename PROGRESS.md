@@ -2,6 +2,10 @@
 
 Newest first. Add an entry for every significant change (see `CLAUDE.md`).
 
+## 2026-12-13 — Site quality fixes for indexing
+- **Found:** `app/layout.js` had a global `alternates.canonical: "/"`, so every page without its own canonical (all `/shreni/*` category pages and `/kathayen`) told Google it was a copy of the homepage. Search Console (13 Dec): still 0 impressions; Vercel Analytics (30 days): 37 visitors / 82 page views, all direct (WhatsApp), 65% Android — the two Kulbir Singh Rawat posts got 24 of the visitors.
+- **Changed:** removed the global canonical; own canonical on home, `/kathayen` (+ better title/description) and `/shreni/*` (+ keyword titles); categories with < 3 posts (लोक कथाएँ, धाम समाचार) are `noindex, follow` and out of the sitemap; Hinglish post pages are `noindex, follow` and out of the sitemap (transliterated copies). Sitemap: 60 → 35 URLs, all indexable.
+
 ## 2026-12-11 — Real temple photos (Wikimedia Commons, free licenses)
 - **Added:** one real, credited photo in 18 posts (both Hindi and Hinglish): Kedarnath, Tungnath, Surkanda, Hidimba, Bijli Mahadev, Naina Devi (1934 photo), Bajreshwari, Kalimath, Dhari Devi, Bhimakali, Omkareshwar Ukhimath (Kedarnath news + winter Chardham), Badrinath, Roopkund, Nanda Raj Jat 2026 (Bedni Bugyal), Chitai Golu Devta, Jageshwar, Jatoli. Licenses: CC0 / Public domain / CC BY 2.0-4.0 / CC BY-SA 3.0-4.0, each with author + license link in the caption. Hotlinked from upload.wikimedia.org (our cloud/device can't download from Wikimedia; GitHub's page blocks cross-site fetch). CSS `.prose figure.photo`.
 - **Not found on Commons:** Daat Kali (only a photo of a public figure — skipped), Kamleshwar Mahadev Srinagar. No video B-roll added (Commons videos are large WebM files).
