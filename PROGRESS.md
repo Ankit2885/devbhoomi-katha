@@ -2,6 +2,12 @@
 
 Newest first. Add an entry for every significant change (see `CLAUDE.md`).
 
+## 2026-12-13 — 3 Makar Sankranti / winter-festival posts + Ghughutiya 2027 update
+- **Why:** Google Trends (India, 5 years) shows "ghughutiya" / "uttarayani" spiking every mid-January and "pandav nritya" rising in December; posts go up a month early so Google can index them before the peak.
+- **Added (Hindi + Hinglish, FAQ, keywords, sources):** पांडव नृत्य / पांडव लीला (गढ़वाल, पर्व-परंपरा; CC0 Commons photo "Kulsari.jpg"); गिंदी (गेंद) मेला 2027, पौड़ी गढ़वाल (Makar Sankranti 15 Jan 2027, per Drik Panchang); मनाली के 9 गाँव 42 दिन मौन — देव आदेश (हिमाचल, ऐसा क्यों?; CC BY-SA photo "Jungle deity in Manali valley.jpg", marked symbolic). Covers + inline art from `make-art7.js` (`design/covers`, `design/images`).
+- **Updated:** `ghughutiya-aur-kauva` — 2027 date box, "घुघुतिया 2027 कब है?" section, FAQ, keywords, `updated: 2026-12-13`, links to the two new Makar Sankranti posts. Sitemap 35 → 38 URLs.
+- **Hedged:** Dadamandi mela start year (~1877, no firm source); exact dates of the Manali silence are set each year by the deity's kardar.
+
 ## 2026-12-13 — Site quality fixes for indexing
 - **Found:** `app/layout.js` had a global `alternates.canonical: "/"`, so every page without its own canonical (all `/shreni/*` category pages and `/kathayen`) told Google it was a copy of the homepage. Search Console (13 Dec): still 0 impressions; Vercel Analytics (30 days): 37 visitors / 82 page views, all direct (WhatsApp), 65% Android — the two Kulbir Singh Rawat posts got 24 of the visitors.
 - **Changed:** removed the global canonical; own canonical on home, `/kathayen` (+ better title/description) and `/shreni/*` (+ keyword titles); categories with < 3 posts (लोक कथाएँ, धाम समाचार) are `noindex, follow` and out of the sitemap; Hinglish post pages are `noindex, follow` and out of the sitemap (transliterated copies). Sitemap: 60 → 35 URLs, all indexable.
