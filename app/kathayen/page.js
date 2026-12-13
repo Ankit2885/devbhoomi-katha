@@ -4,7 +4,11 @@ import { getAllPosts } from "@/lib/posts";
 import PostGrid from "@/components/PostGrid";
 import T from "@/components/T";
 
-export const metadata = { title: "सभी कथाएँ" };
+export const metadata = {
+  title: "सभी कथाएँ — गढ़वाल, हिमाचल और उत्तराखंड के देवी-देवता और धाम",
+  description: "देवभूमि कथा की सभी कथाएँ एक जगह: गढ़वाल, हिमाचल और कुमाऊँ के देवी-देवता, शक्तिपीठ, धाम, लोक कथाएँ, परंपराएँ और धाम समाचार।",
+  alternates: { canonical: "/kathayen" },
+};
 
 export default function AllPosts() {
   const posts = getAllPosts();
