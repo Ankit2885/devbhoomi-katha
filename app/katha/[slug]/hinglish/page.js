@@ -14,8 +14,8 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const post = await getPost(slug);
   if (!post || !post.htmlHg) return {};
-  const title = post.titleHg || post.title;
-  const description = post.excerptHg || post.excerpt;
+  const title = post.seoTitleHg || post.titleHg || post.title;
+  const description = post.seoDescHg || post.excerptHg || post.excerpt;
   const path = postPath(post.slug, "hg");
   return {
     title,
