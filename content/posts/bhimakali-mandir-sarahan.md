@@ -60,7 +60,7 @@ sources:
 - परंपरा के अनुसार मंदिर में **सिर ढककर** (टोपी पहनकर) प्रवेश किया जाता है — नियम मंदिर पर लिखे होते हैं, उनका पालन करें।
 - सर्दियों में सराहन में बर्फ़ पड़ सकती है — मौसम देखकर निकलें।
 
-हिमाचल के और धाम — [नैना देवी](/katha/naina-devi-mandir-bilaspur-shaktipeeth), [जटोली शिव मंदिर](/katha/jatoli-shiv-mandir-solan), [बिजली महादेव](/katha/bijli-mahadev-kullu-rahasya)। सभी कथाएँ [हिमाचल पेज](/kshetra/himachal) पर।
+हिमाचल के और धाम — [नैना देवी](/katha/naina-devi-mandir-bilaspur-shaktipeeth), [जटोली शिव मंदिर](/katha/jatoli-shiv-mandir-solan), [बिजली महादेव](/katha/bijli-mahadev-kullu-rahasya), शिमला ज़िले का ही [हाटकोटी हाटेश्वरी माता मंदिर](/katha/hatkoti-hateshwari-mata-mandir-shimla)। सभी कथाएँ [हिमाचल पेज](/kshetra/himachal) पर।
 
 ## अक्सर पूछे जाने वाले सवाल
 

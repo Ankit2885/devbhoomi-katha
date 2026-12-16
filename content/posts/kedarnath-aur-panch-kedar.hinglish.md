@@ -12,7 +12,7 @@ Samudra tal se lagbhag 3,583 metre ki oonchai par, barfeeli chotiyon ke beech kh
 
 Mahabharat yuddh mein Pandavon ke haathon apne hi bhaiyon aur guruon ki mrityu hui thi. Is paap se mukti ke liye woh **Bhagwan Shiv** ka aashirwad chahte the. Lekin Shiv unse naraaz the aur unhe darshan nahi dena chahte the.
 
-Shiv Kashi se nikalkar Himalaya aa gaye aur **Guptkashi** mein chhip gaye. (Isiliye us jagah ka naam "Gupt" Kashi pada.)
+Shiv Kashi se nikalkar Himalaya aa gaye aur **Guptkashi** mein chhip gaye. (Isiliye us jagah ka naam "Gupt" Kashi pada.) Isi Kedarghati mein woh sthaan bhi hai jahan manyata ke anusaar Shiv-Parvati ka vivah hua tha — [Triyuginarayan mandir](/katha/triyuginarayan-mandir-shiv-parvati-vivah-sthal).
 
 ## Bail roop mein Shiv
 

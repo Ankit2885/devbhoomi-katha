@@ -59,7 +59,7 @@ sources:
 
 ## मकर संक्रांति पर पहाड़ के और रंग
 
-उसी दिन पौड़ी गढ़वाल में [गिंदी (गेंद) मेला](/katha/gindi-gend-mela-makar-sankranti-pauri-garhwal) होता है, और हिमाचल में मनाली के 9 गाँवों में [42 दिन का देव-मौन](/katha/manali-9-gaon-42-din-maun-dev-aadesh) शुरू होता है।
+उसी दिन उत्तरकाशी में [माघ मेला (बाड़ाहाट कू थौलू)](/katha/uttarkashi-magh-mela-badahat-ku-thaulu-2027) शुरू होता है, पौड़ी गढ़वाल में [गिंदी (गेंद) मेला](/katha/gindi-gend-mela-makar-sankranti-pauri-garhwal) होता है, और हिमाचल में मनाली के 9 गाँवों में [42 दिन का देव-मौन](/katha/manali-9-gaon-42-din-maun-dev-aadesh) शुरू होता है।
 
 ## अक्सर पूछे जाने वाले सवाल
 

@@ -46,7 +46,7 @@ Dadamandi ke mele ke baare me kaha jaata hai ki ye **19vi sadi ke aakhir** (kare
 
 ## Makar Sankranti, Uttarayani aur Gindi
 
-Makar Sankranti par Surya **Uttarayan** hote hain. Pahad me ise nayi shuruaat ka din maana jaata hai — Kumaon me ye [Ghughutiya / Uttarayani](/katha/ghughutiya-aur-kauva) hai, Garhwal me kai jagah **Khichdi Sankranti**, aur Pauri ke in ilaakon me **Gindi Mela**. Isi din se Himachal ke Manali ke 9 gaon me [42 din ka dev-maun](/katha/manali-9-gaon-42-din-maun-dev-aadesh) bhi shuru hota hai.
+Makar Sankranti par Surya **Uttarayan** hote hain. Pahad me ise nayi shuruaat ka din maana jaata hai — Kumaon me ye [Ghughutiya / Uttarayani](/katha/ghughutiya-aur-kauva) hai, Garhwal me kai jagah **Khichdi Sankranti**, Uttarkashi me [Magh Mela (Badahat ku Thaulu)](/katha/uttarkashi-magh-mela-badahat-ku-thaulu-2027), aur Pauri ke in ilaakon me **Gindi Mela**. Isi din se Himachal ke Manali ke 9 gaon me [42 din ka dev-maun](/katha/manali-9-gaon-42-din-maun-dev-aadesh) bhi shuru hota hai.
 
 Garhwal ki aur paramparayein: [Pandav Nritya](/katha/pandav-nritya-garhwal-pandav-lila) · [Garhwal kshetra ki sabhi kathayein](/kshetra/garhwal).
 

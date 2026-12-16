@@ -54,6 +54,8 @@ Kareeb 42 din baad jab manyata ke anusaar devta tapasya se lautte hain, to mandi
 
 **Ek vyavahaarik nazariya:** January-February me ye ilaaka barf se dhaka rehta hai, kheti ka kaam waise bhi ruka rehta hai. Aise me ye samay prakriti aur kheton ko aaraam dene, aur shaanti se ghar-parivaar ke saath rehne ka samay bhi ban jaata hai. Kai log ise aaj ke "digital detox" se bhi jodte hain.
 
+Isi din Uttarakhand me [Uttarkashi ka Magh mela](/katha/uttarkashi-magh-mela-badahat-ku-thaulu-2027) aur [Gindi mela](/katha/gindi-gend-mela-makar-sankranti-pauri-garhwal) bhi shuru hote hain.
+
 Chaahe jo bhi nazariya ho, ye parampara dikhaati hai ki Himachal ke gaon me aaj bhi **devta aur samudaay ka rishta** kitna gehra hai. Himachal ki aur kathayein: [Himachal kshetra ki sabhi kathayein](/kshetra/himachal).
 
 ## Paryatakon ke liye zaroori baat

@@ -50,7 +50,7 @@ Himachal ki Kathkuni shaili ka ek aur roop — [Hidimba Devi mandir, Manali](/ka
 - Parampara ke anusaar mandir me **sir dhakkar** (topi pehenkar) pravesh kiya jaata hai — niyam mandir par likhe hote hain, unka paalan karein.
 - Sardiyon me Sarahan me barf pad sakti hai — mausam dekhkar niklein.
 
-Himachal ke aur dhaam — [Naina Devi](/katha/naina-devi-mandir-bilaspur-shaktipeeth), [Jatoli Shiv mandir](/katha/jatoli-shiv-mandir-solan), [Bijli Mahadev](/katha/bijli-mahadev-kullu-rahasya). Sabhi kathayein [Himachal page](/kshetra/himachal) par.
+Himachal ke aur dhaam — [Naina Devi](/katha/naina-devi-mandir-bilaspur-shaktipeeth), [Jatoli Shiv mandir](/katha/jatoli-shiv-mandir-solan), [Bijli Mahadev](/katha/bijli-mahadev-kullu-rahasya), Shimla zile ka hi [Hatkoti Hateshwari Mata mandir](/katha/hatkoti-hateshwari-mata-mandir-shimla). Sabhi kathayein [Himachal page](/kshetra/himachal) par.
 
 ## Aksar poochhe jaane wale sawal
 
