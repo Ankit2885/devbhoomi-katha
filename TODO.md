@@ -7,7 +7,8 @@
 - [ ] Bing Webmaster Tools me katha sitemap add karein (https://www.bing.com/webmasters → Add site → Import from Google Search Console).
 
 ## Claude — next
-- [ ] 17 Dec: Magh Mela + Jayanti Mata post ke liye Request indexing (ek baar).
+- [x] 16 Dec: Magh Mela + Jayanti Mata indexing requested; Validate fix started for 21 crawled + 37 discovered pages.
+- [ ] 17 Dec: Request indexing (ek-ek baar) — /kshetra/himachal, /kshetra/garhwal, /kathayen (quota 16 Dec khatam).
 - [ ] 23 Dec: +7 din impressions check (GROWTH_TRACKER + CONTENT_TRACKER).
 - [ ] Responsive WebP covers (600w) for mobile LCP < 2.5 s.
 - [ ] Weekly plan in CONTENT_TRACKER.md (Makar Sankranti 2027 Garhwal post by ~2 Jan).
