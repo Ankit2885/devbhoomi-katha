@@ -1,10 +1,11 @@
+import { site } from "@/lib/site";
 import T from "@/components/T";
 import { Divider } from "@/components/Ornaments";
 import SocialLinks from "@/components/SocialLinks";
 
 export const metadata = {
   title: "परिचय — देवभूमि कथा कौन लिखता है और कैसे",
-  description: "देवभूमि कथा गढ़वाल, हिमाचल और उत्तराखंड के देवी-देवताओं, धामों और लोक कथाओं का संग्रह है। जानिए हम कथाएँ कैसे लिखते हैं, तथ्य कैसे जाँचते हैं और हमसे कैसे जुड़ें।",
+  description: "देवभूमि कथा गढ़वाल, हिमाचल और उत्तराखंड के देवी-देवताओं, धामों और लोक कथाओं का संग्रह है। जानिए हम कथाएँ कैसे लिखते और तथ्य कैसे जाँचते हैं।",
   alternates: { canonical: "/parichay" },
 };
 
@@ -12,8 +13,17 @@ const HI = `<p>उत्तराखंड को यूँ ही <strong>द�
 const HG = `<p>Uttarakhand ko yun hi <strong>Devbhoomi</strong> nahi kaha jaata. Yahan har gaon ka apna devta hai, har pahad ki apni katha aur har nadi ki apni manyata.</p><p><strong>Devbhoomi Katha</strong> inhi kathaon ko ek jagah sahejne ki koshish hai — Golu Devta se Nanda Devi tak, Jagar se Raj Jat tak. Saath hi hum un sawalon par bhi baat karte hain jo aksar mann mein aate hain: <em>aisa kyon hota hai?</em></p><p>Hum har katha ko manyata, itihaas aur vigyan — teeno nazariye se rakhne ki koshish karte hain, taaki aastha ka samman bhi ho aur jaankari bhi sahi rahe.</p><p>Agar aapke gaon ki koi katha ya parampara hai jo duniya tak pahunchni chahiye, to humein zaroor bataiye.</p><h2>Hum kaise likhte hain</h2><ul><li>Har katha me <strong>manyata</strong> (lok vishwas) aur <strong>itihaas/tathya</strong> ko alag-alag saaf likha jaata hai.</li><li>Tareekh, oonchai, ghatnayein jaise tathya bharosemand sroton (akhbaar, sarkari/mandir samiti ki jaankari, Wikipedia) se jaanche jaate hain, aur samachar wali post ke neeche srot diye jaate hain.</li><li>Koi galti dikhe to YouTube ya Facebook par bataiye — hum use jaldi theek karte hain.</li></ul><h2>Humse jude log</h2><p><strong>Kulbir Singh Rawat</strong> pahad ki sanskriti aur gaon ki paramparaon par likhte hain aur YouTube channel <em>Charakot village</em> chalate hain. Unke lekh unke apne naam se chhapte hain.</p>`;
 
 export default function About() {
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    name: `परिचय — ${site.name}`,
+    url: `${site.url}/parichay`,
+    inLanguage: "hi",
+    about: { "@type": "Organization", name: site.name, url: site.url },
+  };
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <section className="page-head">
         <div className="wrap">
           <div className="ph-ic">🙏</div>
