@@ -1,0 +1,14 @@
+# देवभूमि कथा (Devbhoomi Katha)
+
+> Hindi blog about the folk tales, deities (devi-devta), temples (pavan dham), festivals and traditions of Garhwal (Uttarakhand) and Himachal Pradesh. Every story is written as मान्यता/लोक कथा, with sources for dates and facts. Each Hindi post also has a Hinglish (Roman Hindi) version.
+
+## Main pages
+- [Home](https://katha.creatorkitly.com/): latest and most popular stories
+- [All stories](https://katha.creatorkitly.com/kathayen)
+- [Garhwal](https://katha.creatorkitly.com/kshetra/garhwal): stories from Garhwal, Uttarakhand
+- [Himachal](https://katha.creatorkitly.com/kshetra/himachal): stories from Himachal Pradesh
+- [About](https://katha.creatorkitly.com/parichay)
+
+## Story URLs
+- Hindi: https://katha.creatorkitly.com/katha/<slug>
+- Hinglish: https://katha.creatorkitly.com/katha/<slug>/hinglish
