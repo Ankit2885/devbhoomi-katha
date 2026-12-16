@@ -19,8 +19,16 @@ export default function Home() {
   const regionCount = (slug) => posts.filter((p) => p.regions.includes(slug)).length;
   const countBy = (slug) => posts.filter((p) => p.category === slug).length;
 
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "WebSite", "@id": `${site.url}/#website`, name: site.name, alternateName: site.nameHinglish, url: site.url, inLanguage: "hi", description: site.tagline, publisher: { "@id": `${site.url}/#org` } },
+      { "@type": "Organization", "@id": `${site.url}/#org`, name: site.name, url: site.url, logo: { "@type": "ImageObject", url: `${site.url}/icon-512.png`, width: 512, height: 512 }, sameAs: Object.values(site.social || {}).filter(Boolean) },
+    ],
+  };
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <section className="hero">
         <Bell className="bell bell-l" />
         <Bell className="bell bell-l2" />
