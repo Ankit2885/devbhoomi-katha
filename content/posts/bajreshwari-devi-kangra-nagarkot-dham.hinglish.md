@@ -48,7 +48,7 @@ Mandir parisar me **Bhairav** ka chhota mandir bhi hai, aur mukhya dwaar par **N
 - Kangra Kila, aur nazdeek ke Jwala Ji va Chamunda Devi mandir bhi kai shraddhalu ek hi yatra me karte hain.
 - Sardiyon me Dharamshala-Kangra kshetra me thand rehti hai — garam kapde saath rakhein.
 
-Himachal ka doosra bada Shaktipeeth bhi padhein — [Naina Devi mandir, Bilaspur](/katha/naina-devi-mandir-bilaspur-shaktipeeth). Baijnath ke paas Santan Daatri [Simsa Mata mandir](/katha/simsa-mata-mandir-mandi-santan-daatri) bhi padhein. Garhwal ka Shaktipeeth — [Surkanda Devi](/katha/surkanda-devi-shaktipeeth). Himachal ki sabhi kathayein [yahan](/kshetra/himachal) hain.
+Himachal ka doosra bada Shaktipeeth bhi padhein — [Naina Devi mandir, Bilaspur](/katha/naina-devi-mandir-bilaspur-shaktipeeth). Kangra kile ke saamne ki pahadi par [Jayanti Mata mandir](/katha/jayanti-mata-mandir-kangra) aur Baijnath ke paas Santan Daatri [Simsa Mata mandir](/katha/simsa-mata-mandir-mandi-santan-daatri) bhi padhein. Garhwal ka Shaktipeeth — [Surkanda Devi](/katha/surkanda-devi-shaktipeeth). Himachal ki sabhi kathayein [yahan](/kshetra/himachal) hain.
 
 ## Aksar poochhe jaane wale sawal
 
