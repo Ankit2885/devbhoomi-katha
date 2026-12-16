@@ -2,6 +2,10 @@
 
 Newest first. Add an entry for every significant change (see `CLAUDE.md`).
 
+## 2026-12-14 — Indexing check + Uttarkashi Magh Mela post
+- **Checked:** Google `site:katha.creatorkitly.com` → 0 results; Bing → none; creatorkitly.com itself has only 4 pages in Google. Live site technically fine (robots allow, `index, follow`, canonical OK, sitemap 200). Chrome extension was disconnected, so Search Console numbers could not be read.
+- **Added:** उत्तरकाशी माघ मेला 2027 (बाड़ाहाट कू थौलू) — Hindi + Hinglish, FAQ, CC BY-SA Commons photo of Kandar Devta temple, art from `make-art8.js`. Source: Himantar report of the 2026 opening (14 Jan 2026). Cross-linked from the Gindi, Manali and Ghughutiya posts. Sitemap 38 → 39.
+
 ## 2026-12-13 — 3 Makar Sankranti / winter-festival posts + Ghughutiya 2027 update
 - **Why:** Google Trends (India, 5 years) shows "ghughutiya" / "uttarayani" spiking every mid-January and "pandav nritya" rising in December; posts go up a month early so Google can index them before the peak.
 - **Added (Hindi + Hinglish, FAQ, keywords, sources):** पांडव नृत्य / पांडव लीला (गढ़वाल, पर्व-परंपरा; CC0 Commons photo "Kulsari.jpg"); गिंदी (गेंद) मेला 2027, पौड़ी गढ़वाल (Makar Sankranti 15 Jan 2027, per Drik Panchang); मनाली के 9 गाँव 42 दिन मौन — देव आदेश (हिमाचल, ऐसा क्यों?; CC BY-SA photo "Jungle deity in Manali valley.jpg", marked symbolic). Covers + inline art from `make-art7.js` (`design/covers`, `design/images`).
@@ -67,3 +71,10 @@ Newest first. Add an entry for every significant change (see `CLAUDE.md`).
 ## 2026-11-15 — Site launched
 - Next.js 15 blog, Design C (Aipan), Hindi + Hinglish + Google auto-translate, share bar, likes API, related posts, sitemap/robots.
 - Deployed on Vercel from GitHub `Ankit2885/devbhoomi-katha`; domain `katha.creatorkitly.com` via Cloudflare CNAME (DNS only).
+
+## 2026-12-16 — SEO audit + 3 Trends-based posts
+- Search Console: katha has 0 indexed pages (37 discovered, 21 crawled-not-indexed), no referring pages. Details in `SEO_AUDIT_2026-12-16.md`.
+- New posts (Google Trends Rising/Breakout): `triyuginarayan-mandir-shiv-parvati-vivah-sthal`, `simsa-mata-mandir-mandi-santan-daatri`, `hatkoti-hateshwari-mata-mandir-shimla` (+ covers/illustrations in design/).
+- Internal links to them from Kedarnath, Bhimakali and Bajreshwari posts. Added `public/llms.txt`.
+- New trackers: `CONTENT_TRACKER.md` (2 posts/week plan), `GROWTH_TRACKER.md`, `SEO_LOG.md`.
+- Next: backlinks (YouTube/Facebook/WhatsApp shares), +7d impression check on 23 Dec.

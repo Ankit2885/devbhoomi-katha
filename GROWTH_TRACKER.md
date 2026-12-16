@@ -1,0 +1,5 @@
+# GROWTH_TRACKER.md — Search Console numbers (katha.creatorkitly.com)
+
+| Date checked | Indexed (katha) | Not indexed (katha sitemap) | Impressions 28d | Clicks 28d | Notes |
+|---|---|---|---|---|---|
+| 2026-12-16 | 0 | 58 (37 discovered, 21 crawled) | 0 | 0 | No referring pages. Homepage indexing requested. 3 new posts. |
