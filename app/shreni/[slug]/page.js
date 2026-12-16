@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { categories } from "@/lib/site";
+import { categories, site } from "@/lib/site";
 import { getAllPosts } from "@/lib/posts";
 import PostGrid from "@/components/PostGrid";
 import T from "@/components/T";
@@ -30,8 +30,18 @@ export default async function CategoryPage({ params }) {
   const cat = categories.find((c) => c.slug === slug);
   if (!cat) notFound();
   const posts = getAllPosts().filter((p) => p.category === slug);
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: `${cat.hi} — ${site.name}`,
+    description: cat.descHi,
+    url: `${site.url}/shreni/${cat.slug}`,
+    inLanguage: "hi",
+    hasPart: posts.map((p) => ({ "@type": "Article", headline: p.title, url: `${site.url}/katha/${p.slug}` })),
+  };
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <section className="page-head">
         <div className="wrap">
           <div className="ph-ic">{cat.icon}</div>
