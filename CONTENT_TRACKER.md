@@ -11,7 +11,7 @@
 | Week | Tue (new post) | Wed (update) | Fri (new post) |
 |---|---|---|---|
 | 14–20 Dec 2026 | Triyuginarayan + Simsa Mata + Hatkoti (16 Dec, catch-up batch) | Kedarnath/Bhimakali/Bajreshwari: links to new posts | — |
-| 21–27 Dec 2026 | Jayanti Mata mandir, Kangra (Trends: Breakout HP) | Uttarkashi Magh Mela: final dates check | Makar Sankranti 2027 Garhwal (date post, 7–14 days before 14/15 Jan) |
+| 21–27 Dec 2026 | Hatkoti/Simsa +7d check; next idea from Trends rising | Uttarkashi Magh Mela: final dates check | Makar Sankranti 2027 Garhwal (date post, 7–14 days before 14/15 Jan) |
 | 28 Dec–3 Jan | Dakshin Kali mandir (Trends: Breakout UK) — check it is Garhwal | Manali 42 din maun: update before 15 Jan | Char Dham Yatra 2027 kapat dates (only after official announcement) |
 
 ## Posts
@@ -20,6 +20,7 @@
 | triyuginarayan-mandir-shiv-parvati-vivah-sthal | त्रियुगीनारायण मंदिर / triyogi narayan mandir | Trends UK 90d: "triyogi narayan mandir" Breakout; Triyuginarayan Temple topic +90%; news: 723 weddings 2026 | Live | 2026-12-16 | 2026-12-16 | | | +7d check 23 Dec |
 | simsa-mata-mandir-mandi-santan-daatri | सिमसा माता मंदिर | Trends HP 90d: Simsa Mata Mandir topic +200%, Simsa +180% | Live | 2026-12-16 | 2026-12-16 | | | +7d check 23 Dec |
 | hatkoti-hateshwari-mata-mandir-shimla | हाटकोटी मंदिर / hateshwari mata | Trends HP 90d: Hatkoti +600% | Live | 2026-12-16 | 2026-12-16 | | | +7d check 23 Dec |
+| jayanti-mata-mandir-kangra | जयंती माता मंदिर कांगड़ा | Trends HP 90d: "Jayanti Mata Mandir" topic Breakout | Live | 2026-12-16 | retry 17 Dec (quota) | | | +7d check 23 Dec |
 | uttarkashi-magh-mela-badahat-ku-thaulu-2027 | उत्तरकाशी माघ मेला 2027 | festival (14 Jan) | Live | 2026-12-16 | failed 16 Dec, retry 17 Dec | | | update after mela |
 
 ## Updates queue (old pages)

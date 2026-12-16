@@ -11,3 +11,5 @@ Rule: request indexing only for new or changed pages, once. Never mass-request d
 | 2026-12-16 | Request indexing | /katha/simsa-mata-mandir-mandi-santan-daatri |
 | 2026-12-16 | Request indexing | /katha/hatkoti-hateshwari-mata-mandir-shimla |
 | 2026-12-16 | Request indexing failed ("something went wrong", daily limit likely) — retry once on 17 Dec | /katha/uttarkashi-magh-mela-badahat-ku-thaulu-2027 |
+| 2026-12-16 | Code: short <title> (shortTitle/seo_title), meta description ≤155 (shortDesc), JSON-LD on home/kathayen/shreni/parichay, Kumaon+Parichay descriptions | lib/posts.js, app/* |
+| 2026-12-16 | New post Jayanti Mata Kangra; link from Bajreshwari | — |

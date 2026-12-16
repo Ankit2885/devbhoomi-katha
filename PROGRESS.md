@@ -78,3 +78,10 @@ Newest first. Add an entry for every significant change (see `CLAUDE.md`).
 - Internal links to them from Kedarnath, Bhimakali and Bajreshwari posts. Added `public/llms.txt`.
 - New trackers: `CONTENT_TRACKER.md` (2 posts/week plan), `GROWTH_TRACKER.md`, `SEO_LOG.md`.
 - Next: backlinks (YouTube/Facebook/WhatsApp shares), +7d impression check on 23 Dec.
+
+## 2026-12-16 (shaam) — full live SEO audit + fixes
+- Live audit of all 42 sitemap URLs (see second part of `SEO_AUDIT_2026-12-16.md`): status/canonical/H1/alt/robots/links all OK.
+- Fixed: `<title>` shortened for long titles (`shortTitle()` / `seo_title`), meta description ≤155 (`shortDesc()` / `seo_description`) in `lib/posts.js` + post pages; JSON-LD added to home (WebSite+Organization), /kathayen + /shreni (CollectionPage), /parichay (AboutPage); Kumaon and Parichay descriptions.
+- New post: `jayanti-mata-mandir-kangra` (Trends Breakout, Himachal). Link from Bajreshwari post.
+- New `TODO.md` with owner to-dos (backlinks, Bing) and next steps.
+
