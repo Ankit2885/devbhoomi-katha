@@ -20,7 +20,7 @@
 | triyuginarayan-mandir-shiv-parvati-vivah-sthal | त्रियुगीनारायण मंदिर / triyogi narayan mandir | Trends UK 90d: "triyogi narayan mandir" Breakout; Triyuginarayan Temple topic +90%; news: 723 weddings 2026 | Live | 2026-12-16 | 2026-12-16 | | | +7d check 23 Dec |
 | simsa-mata-mandir-mandi-santan-daatri | सिमसा माता मंदिर | Trends HP 90d: Simsa Mata Mandir topic +200%, Simsa +180% | Live | 2026-12-16 | 2026-12-16 | | | +7d check 23 Dec |
 | hatkoti-hateshwari-mata-mandir-shimla | हाटकोटी मंदिर / hateshwari mata | Trends HP 90d: Hatkoti +600% | Live | 2026-12-16 | 2026-12-16 | | | +7d check 23 Dec |
-| uttarkashi-magh-mela-badahat-ku-thaulu-2027 | उत्तरकाशी माघ मेला 2027 | festival (14 Jan) | Live | 2026-12-16 | | | | update after mela |
+| uttarkashi-magh-mela-badahat-ku-thaulu-2027 | उत्तरकाशी माघ मेला 2027 | festival (14 Jan) | Live | 2026-12-16 | failed 16 Dec, retry 17 Dec | | | update after mela |
 
 ## Updates queue (old pages)
 | Page | Why | Planned |
