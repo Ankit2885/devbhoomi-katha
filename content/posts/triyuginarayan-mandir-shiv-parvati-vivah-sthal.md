@@ -66,7 +66,7 @@ sources:
 
 ## आस-पास के धाम
 
-केदारघाटी में त्रियुगीनारायण के साथ इन धामों के दर्शन भी किए जा सकते हैं — [केदारनाथ और पंचकेदार की कथा](/katha/kedarnath-aur-panch-kedar), सर्दियों में केदार बाबा की गद्दी [ऊखीमठ का ओंकारेश्वर मंदिर](/katha/kedarnath-kapat-band-omkareshwar-2026), [कालीमठ शक्तिपीठ](/katha/kalimath-mandir-rudraprayag-shaktipeeth) और [तुंगनाथ](/katha/tungnath-sabse-uncha-shiv-mandir)। गढ़वाल की सारी कथाएँ [गढ़वाल पेज](/kshetra/garhwal) पर हैं।
+केदारघाटी में त्रियुगीनारायण के साथ इन धामों के दर्शन भी किए जा सकते हैं — [केदारनाथ और पंचकेदार की कथा](/katha/kedarnath-aur-panch-kedar), सर्दियों में केदार बाबा की गद्दी [ऊखीमठ का ओंकारेश्वर मंदिर](/katha/kedarnath-kapat-band-omkareshwar-2026), [कालीमठ शक्तिपीठ](/katha/kalimath-mandir-rudraprayag-shaktipeeth), [तुंगनाथ](/katha/tungnath-sabse-uncha-shiv-mandir) और शिव-पार्वती के पुत्र कार्तिकेय का धाम [कार्तिक स्वामी मंदिर](/katha/kartik-swami-mandir-rudraprayag-mahadeepam)। गढ़वाल की सारी कथाएँ [गढ़वाल पेज](/kshetra/garhwal) पर हैं।
 
 ## अक्सर पूछे जाने वाले सवाल
 

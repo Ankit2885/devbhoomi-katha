@@ -54,7 +54,7 @@ Iska fayda Kedarghati ke logon ko bhi mil raha hai — Kedarnath ke kapat band h
 
 ## Aas-paas ke dhaam
 
-Kedarghati me Triyuginarayan ke saath in dhaamon ke darshan bhi kiye ja sakte hain — [Kedarnath aur Panchkedar ki katha](/katha/kedarnath-aur-panch-kedar), sardiyon me Kedar Baba ki gaddi [Ukhimath ka Omkareshwar mandir](/katha/kedarnath-kapat-band-omkareshwar-2026), [Kalimath Shaktipeeth](/katha/kalimath-mandir-rudraprayag-shaktipeeth) aur [Tungnath](/katha/tungnath-sabse-uncha-shiv-mandir). Garhwal ki saari kathayen [Garhwal page](/kshetra/garhwal) par hain.
+Kedarghati me Triyuginarayan ke saath in dhaamon ke darshan bhi kiye ja sakte hain — [Kedarnath aur Panchkedar ki katha](/katha/kedarnath-aur-panch-kedar), sardiyon me Kedar Baba ki gaddi [Ukhimath ka Omkareshwar mandir](/katha/kedarnath-kapat-band-omkareshwar-2026), [Kalimath Shaktipeeth](/katha/kalimath-mandir-rudraprayag-shaktipeeth), [Tungnath](/katha/tungnath-sabse-uncha-shiv-mandir) aur Shiv-Parvati ke putra Kartikeya ka dhaam [Kartik Swami mandir](/katha/kartik-swami-mandir-rudraprayag-mahadeepam). Garhwal ki saari kathayen [Garhwal page](/kshetra/garhwal) par hain.
 
 ## Aksar poochhe jaane wale sawal
 
