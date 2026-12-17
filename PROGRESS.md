@@ -85,3 +85,7 @@ Newest first. Add an entry for every significant change (see `CLAUDE.md`).
 - New post: `jayanti-mata-mandir-kangra` (Trends Breakout, Himachal). Link from Bajreshwari post.
 - New `TODO.md` with owner to-dos (backlinks, Bing) and next steps.
 
+## 2026-12-17 — check + नई कथा कार्तिक स्वामी
+- Search Console: katha 0 indexed, 0 impressions (28d to 15 Dec). Homepage recrawled 16 Dec after request, still "Crawled – currently not indexed"; live test shows full HTML — technical side OK, the block is site trust (no referring pages).
+- New post `kartik-swami-mandir-rudraprayag-mahadeepam` (Trends + 15 Dec 2026 first Kartik Mahadeepam news). Link from Triyuginarayan.
+

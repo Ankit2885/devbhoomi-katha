@@ -19,3 +19,7 @@ Rule: request indexing only for new or changed pages, once. Never mass-request d
 | 2026-12-16 | **Validate fix** started — katha sitemap "Crawled – currently not indexed" (21 pages) | Search Console → Pages |
 | 2026-12-16 | **Validate fix** started — katha sitemap "Discovered – currently not indexed" (37 pages) | Search Console → Pages |
 | 2026-12-16 | Request indexing → **Quota exceeded** (daily limit reached) | /kshetra/himachal — retry 17 Dec |
+| 2026-12-17 | New post Kartik Swami (Mahadeepam); link from Triyuginarayan | — |
+| 2026-12-17 | IndexNow ping (`ok`, 44 URLs) | — |
+| 2026-12-17 | Request indexing | /katha/kartik-swami-mandir-rudraprayag-mahadeepam |
+| 2026-12-17 | Request indexing (changed 16 Dec: JSON-LD/description) | /kshetra/himachal, /kshetra/garhwal, /kathayen |

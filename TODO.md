@@ -7,8 +7,10 @@
 - [ ] Bing Webmaster Tools me katha sitemap add karein (https://www.bing.com/webmasters → Add site → Import from Google Search Console).
 
 ## Claude — next
+- [ ] 24 Dec: Kartik Swami +7d check; Validate fix status (21 crawled + 37 discovered).
+- [ ] Next posts (CONTENT_TRACKER): Makar Sankranti 2027 Garhwal (publish ~1–7 Jan).
 - [x] 16 Dec: Magh Mela + Jayanti Mata indexing requested; Validate fix started for 21 crawled + 37 discovered pages.
-- [ ] 17 Dec: Request indexing (ek-ek baar) — /kshetra/himachal, /kshetra/garhwal, /kathayen (quota 16 Dec khatam).
+- [x] 17 Dec: Request indexing — /kshetra/himachal, /kshetra/garhwal, /kathayen + Kartik Swami post.
 - [ ] 23 Dec: +7 din impressions check (GROWTH_TRACKER + CONTENT_TRACKER).
 - [ ] Responsive WebP covers (600w) for mobile LCP < 2.5 s.
 - [ ] Weekly plan in CONTENT_TRACKER.md (Makar Sankranti 2027 Garhwal post by ~2 Jan).
